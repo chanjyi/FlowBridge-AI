@@ -1,0 +1,19 @@
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#070A1C"
+secondaryBackgroundColor = "#0E1330"
+textColor = "#E8EAF8"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hide the developer 'Deploy' toolbar; it overlaps the page header on narrow screens.
+toolbarMode = "minimal"
+
+[server]
+# Serves ./static (bundled world map outlines) so the map works offline.
+enableStaticServing = true
+maxUploadSize = 1

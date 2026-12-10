@@ -1,0 +1,364 @@
+{
+  "applied_on": "2026-12-10 Asia/Singapore",
+  "project": "C:\\cjy\\hackathon\\FlowBridge_AI\\FlowBridge_AI",
+  "backup": "C:\\cjy\\hackathon\\FlowBridge_AI\\FlowBridge_AI-backup-20261210-b843353c",
+  "files_applied": 59,
+  "all_post_copy_hashes_match": true,
+  "changed_files": [
+    {
+      "path": ".dockerignore",
+      "before_sha256": "7CFDA477F54D6FBF10AB53D1F6C9C147B1C8A5DF61B97E5327103D90A993D825",
+      "after_sha256": "C7DC70486ADD419DB4ECC2AA57C0899B5580D412AF9CC3475D5C4BE244F5C033",
+      "bytes": 150
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "before_sha256": null,
+      "after_sha256": "D84384E7B9E203AF84197EF42499B9EDDBDB7C78568C2394C5535A172BECDAFD",
+      "bytes": 793
+    },
+    {
+      "path": ".gitignore",
+      "before_sha256": "08373FFD570123F67FB944EF7B56E597BE4C6F0C3B1968C1AB198ECD071CFB52",
+      "after_sha256": "0BF0ED568DEF159108D1647EC32A443165C3DAEC10277A70568F1F83C3FF8563",
+      "bytes": 133
+    },
+    {
+      "path": ".streamlit/config.toml",
+      "before_sha256": "98E9AF21AFAA1BE541677EC4B47200F6439D6B9C527948829416D4CB4835219D",
+      "after_sha256": "66657C2EED148511BFEB8C42C224F7EAC735B8CD8A0FE28228C83C8618CB6048",
+      "bytes": 318
+    },
+    {
+      "path": "AGENTS.md",
+      "before_sha256": "63E1FAE7F8E22A993E552B9037AF0D7826EFC238C3D338B5BD7C7E7ED6172A06",
+      "after_sha256": "5AB9569FE21E144C7B72C67C11E8816E2FBCFEFDAA927EC8E555154F87C9483E",
+      "bytes": 9407
+    },
+    {
+      "path": "app.py",
+      "before_sha256": "7C798522222AA00A43EC4D254586686942E7E4B1FC3F149626C3DD958A5C71CA",
+      "after_sha256": "D2EE54CA3E0E7DA1C5E155B8781068A164B1810B41CEF20424FEC7B391896BED",
+      "bytes": 2822
+    },
+    {
+      "path": "data/benchmarks/SOURCES.md",
+      "before_sha256": "7C94B2279A9646E0798F8371875071E425792CC1F3FE010815A45321DBD33F00",
+      "after_sha256": "4967356D1909D555E93721D8D0B8D833BBB6D575FCEDABB7EFB58EFABFD23B8C",
+      "bytes": 4262
+    },
+    {
+      "path": "docs/advanced_evaluation.json",
+      "before_sha256": "1B3B0AB68BFF4D630C8B1CDD8555A6972D84AF2A67E162E03A1BC2A756801C4F",
+      "after_sha256": "5E4A1E158D70030B5C8098BF1AA86E9A4108360F14FDD6CBDEA412A8CD31CD98",
+      "bytes": 5252
+    },
+    {
+      "path": "docs/audit_baseline_probes.json",
+      "before_sha256": null,
+      "after_sha256": "55AEB4C18E153E7BA36B0EF00DCF09030D24D020C21F1B3F763AEEDB4E9E8931",
+      "bytes": 829
+    },
+    {
+      "path": "docs/audit_baseline_tests.xml",
+      "before_sha256": null,
+      "after_sha256": "B314191B98D990B7019E3B5F58A76B9CA18D36FE16D889FF5F64C629A76A560E",
+      "bytes": 6472
+    },
+    {
+      "path": "docs/audit_environment.json",
+      "before_sha256": null,
+      "after_sha256": "815C132895586458208BBA849ECE998A37545D6CA8549B39D4FC5F9EAE55CF99",
+      "bytes": 1539
+    },
+    {
+      "path": "docs/audit_tests.xml",
+      "before_sha256": null,
+      "after_sha256": "C6BD3784119D5F8E604B98FD29356F458AACD59A849BAF88AC660E5947CB33BA",
+      "bytes": 8556
+    },
+    {
+      "path": "docs/audit_ui_tests.xml",
+      "before_sha256": null,
+      "after_sha256": "B5F2DFF395E1FFB4E005EDDE014EE4E695C0A91AC2567EBFD3063E67A183AFED",
+      "bytes": 2917
+    },
+    {
+      "path": "docs/BROWSER_TEST_REPORT.md",
+      "before_sha256": null,
+      "after_sha256": "8431169BB0FA49E1BB2D402B61E8AD78B3ECE8F96B6D86FB2EEC35563F0D7AA5",
+      "bytes": 4021
+    },
+    {
+      "path": "docs/BUG_FIX_LOG.md",
+      "before_sha256": null,
+      "after_sha256": "6F06CF806097D8A85103229504728864634B6F909E25045E83664A2AA2623B64",
+      "bytes": 4634
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "before_sha256": "E90336C370AF56527CCED95023FC16999DB3A11893B078F7DFAAE508965A307C",
+      "after_sha256": "B7A025867DD9E33DCD1BF11D1E95D846DE08B44CD7591DC79DD78605BDD97264",
+      "bytes": 4633
+    },
+    {
+      "path": "docs/demo_evaluation.json",
+      "before_sha256": "D13AF2837FB32426691B031EB321F945233AB8E8BB83D2BA78D28D363D7EEA22",
+      "after_sha256": "531BE374A0F0BB1105749D660E630BB7506FD11DCD0CE50EB3678A292EA72CF7",
+      "bytes": 4621
+    },
+    {
+      "path": "docs/DEMO_SCRIPT.md",
+      "before_sha256": "8639ABB9B4BCE30964A29F42F54DD7446AECABC2B53FB1D169DCAF1570F7C31A",
+      "after_sha256": "2DCB01F5A0250C65331CAFCA3C59764FC42372497FDD92C5ECC8664B3194A180",
+      "bytes": 3172
+    },
+    {
+      "path": "docs/dependency_audit.json",
+      "before_sha256": null,
+      "after_sha256": "42648BEB6C52E0B6FC6B5D32C35537DD9A146A6B9E696813590CB3F53F95704F",
+      "bytes": 3044
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "before_sha256": "B1D7D7A0307DE2931A73B4DBF0CD7D57AC93712D998C2C524438789B5C5B9668",
+      "after_sha256": "C6C7B01C24478C248845AAC557AA6130B13F2547FD916D0844E1713E8A16F7CC",
+      "bytes": 2651
+    },
+    {
+      "path": "docs/DEPLOYMENT_READINESS.md",
+      "before_sha256": null,
+      "after_sha256": "32191874FC3405A74F8E5BAFB659E5972331373F03251699A5439017E196A144",
+      "bytes": 3235
+    },
+    {
+      "path": "docs/INDEPENDENT_AUDIT_REPORT.md",
+      "before_sha256": null,
+      "after_sha256": "7471D2E9FC970022CDBA721F365F3A0DB7F091FB10DB24B689D23F7A02478F84",
+      "bytes": 7874
+    },
+    {
+      "path": "docs/independent_validation.json",
+      "before_sha256": null,
+      "after_sha256": "B563E64F4A22B46637C71F33C3AC74434624F5D62BE62D62AB17D5737EC4E7B4",
+      "bytes": 136253
+    },
+    {
+      "path": "docs/ML_VALIDATION_REPORT.md",
+      "before_sha256": null,
+      "after_sha256": "9D7C94855D92488C67C020E2F0AD1CCFEF18FC3C833B0A6B89FA8CED6E4E0841",
+      "bytes": 8102
+    },
+    {
+      "path": "docs/MODEL_CARD.md",
+      "before_sha256": "3E0CBD711E883BF6D8F276F23A3CFE4BA616BF747C8D8DCF2C3EBA5B255633AD",
+      "after_sha256": "28F5498E8E8DACFBA152CBF313CD5B05916D4203D0AC8008085502C03F86075E",
+      "bytes": 3729
+    },
+    {
+      "path": "docs/RESEARCH.md",
+      "before_sha256": "2F66B05EB9E10EDAC8826AF9F338E9E60DFE473BA1196299DB9976F8496F49A2",
+      "after_sha256": "25359C6B0697C83A917A80FCE5E4AC7E6B936D228C93F514902B455AB752DF2B",
+      "bytes": 7123
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "before_sha256": "60EF229B486C64AD13EB7CBA53E0BAA75A3FC84B3D25608D26B5086A24AC5EB0",
+      "after_sha256": "8CA6CC134E98D5CAA8159BB0D15D21456B6D0F908D06204D5D164CA8C78113E4",
+      "bytes": 2306
+    },
+    {
+      "path": "docs/security_review.json",
+      "before_sha256": null,
+      "after_sha256": "5944EB17FB144167204145A8BAAF6A04BDCB1A296C8036CB9A92D254F44310C5",
+      "bytes": 197
+    },
+    {
+      "path": "docs/TEST_REPORT.md",
+      "before_sha256": "856F9FD615B4AEECA954BC36B5F43FC06689808C046B0CCAF68A787D8EBCB8D5",
+      "after_sha256": "1C946D68BA9E19DF687351957F7AC8A9A5B73F3A2B8902893AD430AB4B759052",
+      "bytes": 5189
+    },
+    {
+      "path": "flowbridge/anomaly.py",
+      "before_sha256": "DCC1690DF2891F7868E562FC5DD31EFCA2D01A951EEAE7A804E8C27490F865D5",
+      "after_sha256": "94FB20A230D8F529EA9AF73692D895283353EA9184FAF95C2C05052D6D5A17F0",
+      "bytes": 9359
+    },
+    {
+      "path": "flowbridge/audit_validation.py",
+      "before_sha256": null,
+      "after_sha256": "3960769D1972CFDAC4B0CE98F1EA70CBF17882FA18B6164E73D91B25FEE71C83",
+      "bytes": 8682
+    },
+    {
+      "path": "flowbridge/data.py",
+      "before_sha256": "C303D91D0E39706F3AD19207209D78077E2D80085A3212DB464F92B541472546",
+      "after_sha256": "0A4E2A5A8F3F88E3DC8495730E708C39127F29E793D745D300D2546F55FDD66A",
+      "bytes": 4835
+    },
+    {
+      "path": "flowbridge/messages.py",
+      "before_sha256": "E8FEC6472050E5F1F8495BD4CA1C0C37E537628649976E99A3E0A3EB67F1D983",
+      "after_sha256": "DAFE21BC9BA11F5F823E57F24D07FA61A6FA8A24B9BC22E5F3AD72893631E4AF",
+      "bytes": 15548
+    },
+    {
+      "path": "flowbridge/model.py",
+      "before_sha256": "3010701019D78FC62A08C2AF90A14ADF067F0E7B3AEBCF08EF74F5352FA4A424",
+      "after_sha256": "32B3356726381598B94BCEB1E9A7285D0E2B86987E40C6FD7E6A0AB8DB415A49",
+      "bytes": 15186
+    },
+    {
+      "path": "flowbridge/network.py",
+      "before_sha256": "5B4ACF1617CB8BCB6CFA195F74C4E905E2FE3ACDF7A5DD48A3C6D6005A648004",
+      "after_sha256": "96D53553745D628A6249A9440F7A14B462C1CE7C5B7F88B8D5293C7483E135D4",
+      "bytes": 6026
+    },
+    {
+      "path": "flowbridge/optimizer.py",
+      "before_sha256": "C12E1EEAC153B67DEBB38FC807D68C979C709F5B87ABDE525F4E98602C70161F",
+      "after_sha256": "6B6D15FA2AD0D5A994050A323145339144AEED053005323170ECC9D6B92A78AA",
+      "bytes": 4652
+    },
+    {
+      "path": "flowbridge/reports.py",
+      "before_sha256": "33458413292E2FBC97F19187A536D5F2609971B992FC877A2D7BA370D603938E",
+      "after_sha256": "9920074AAD716D6EF7C577DE043FBB7D463BD5411D2C6A818B107928709E2EA3",
+      "bytes": 9648
+    },
+    {
+      "path": "flowbridge/research.py",
+      "before_sha256": "3A64BDA63E2593E74528F6FA5D465A8FB419AD0F6185E85E4989F188C50C78C5",
+      "after_sha256": "233641918ED478C92E169F53F82E4D1090210A2DC044BD5C1A6549391D238B1B",
+      "bytes": 7840
+    },
+    {
+      "path": "flowbridge/resilience.py",
+      "before_sha256": "78E3BB59C7AF5D40CC3487032E61BF5694C59C7E23FAA9D892B696555D1477C0",
+      "after_sha256": "A2463728376FC746F7BD30D1F63D79FCF6BD645CE1A147499FB4995868913174",
+      "bytes": 9705
+    },
+    {
+      "path": "flowbridge/settlement.py",
+      "before_sha256": "03121F48A2F73D11844FD7BCC9BEE3821D1B13EF16DA40A4C37894A5AEBEDE3E",
+      "after_sha256": "D2A2F9079E479E7DCD559D7BE5D11A09A154F20DA6E165D21E8C4C02E94A966D",
+      "bytes": 4812
+    },
+    {
+      "path": "flowbridge/views/common.py",
+      "before_sha256": "DDBBE09E5D0AE39F5B43DFD36CFBA14EF6A33F59607A2B7D35FD661C5AA10EAD",
+      "after_sha256": "4369F0CBC4076AA823A9AAFBF209C97CA271EF04728BE1DC4032E93926D9630C",
+      "bytes": 12375
+    },
+    {
+      "path": "flowbridge/views/evaluation.py",
+      "before_sha256": "DC67475599405E5D5D3D552509D95F810BB5523BFEA79A3253B04A9A12471B39",
+      "after_sha256": "2916D207A0FBFEC61E0912A2603A7E2C1B871759072EDCBFFF25D4ED1A931CE4",
+      "bytes": 7800
+    },
+    {
+      "path": "flowbridge/views/executive.py",
+      "before_sha256": "9FD1BB6B7A16132319198C0D25BCCBA4EA63AA178F226C949727CF8EF3DB4E93",
+      "after_sha256": "4C670F81507FD8D5F261B974763A2CBA3CD5B1492D819B69865BF77DD05FCC68",
+      "bytes": 6361
+    },
+    {
+      "path": "flowbridge/views/messages.py",
+      "before_sha256": "F77E8E8E71C90D063629077B3D493B94D1A28A894B854A401D92CB616B945999",
+      "after_sha256": "23EBF76F3F91B859CB5F5A3521DD947C004D2B8450ACE5B805CD7052C526F265",
+      "bytes": 10190
+    },
+    {
+      "path": "flowbridge/views/network.py",
+      "before_sha256": "40F132B619DCA95F5464C67DAE68CA5F8F776B26E69DF6E1A567DFAB8FCB1B2D",
+      "after_sha256": "A4A60451D6F98AD273DE46B0F168E2E05CA3F10CC8C9AC34CCD18433CD82EE6D",
+      "bytes": 4211
+    },
+    {
+      "path": "flowbridge/views/overview.py",
+      "before_sha256": "16FE3FEA5871398C4EC2287BA87349E4E335B1AE9E9B5302AC976F7454E931CB",
+      "after_sha256": "5F88B33AE101236C114CC0A3AE3FF94F62AE4D88B7779A5D957EE112A2ECED7A",
+      "bytes": 8757
+    },
+    {
+      "path": "flowbridge/views/research.py",
+      "before_sha256": "F9C3E467AE76BAD572D8743B25BA9E94A36760BDE7FA7CEC4DC389C963E1DA23",
+      "after_sha256": "5193D7F5818AB409E0A5D78C76C4C7F3F4AB712642996190302B19D92AC37B8D",
+      "bytes": 9896
+    },
+    {
+      "path": "flowbridge/views/resilience.py",
+      "before_sha256": "8DA29AA461E6AACDFE61D930A07733029C69692F47212FC3524FA69FCD8AB800",
+      "after_sha256": "B8F0442186CE6FB30FA73B5173FB51C0304B94FE4803004A6516D3D1DC2BAC9E",
+      "bytes": 10333
+    },
+    {
+      "path": "flowbridge/views/route.py",
+      "before_sha256": "C1C81760D15FCAB2CC065BF2AE05AE58910867FBCCBD1D7C7D900E782BAD597B",
+      "after_sha256": "38BB46ADD2ED3CAAE957A31E02C91EC96591167641244B66366AB72027E8511F",
+      "bytes": 7954
+    },
+    {
+      "path": "flowbridge/views/scenario.py",
+      "before_sha256": "CB7447067ED3BD3954C680F476696AE0F7C90E476986AF28676E365645C7FA1F",
+      "after_sha256": "87D8130A26A7C545D1F68821AD24DA9AA2436886DA9150AA80522B788762193F",
+      "bytes": 4578
+    },
+    {
+      "path": "flowbridge/views/workflow.py",
+      "before_sha256": null,
+      "after_sha256": "0AABF4CEFA05A8E0AA6F179818BD9BD77B3E4CD60C4C95D239514CCEDF6FBF93",
+      "bytes": 5022
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "6BFA675071C76CFBBCEC32BDEEA86F4066B5F56822386B62910BDDBC353D13F6",
+      "after_sha256": "40FE3E73111540EC690B4A5A404060A4CF5733C03A9D90EFA3AEF80E2B74B030",
+      "bytes": 7875
+    },
+    {
+      "path": "requirements-audit-lock.txt",
+      "before_sha256": null,
+      "after_sha256": "F52D46EEB877DA98150191753B60FCB648962B505419B50F4ECE6D6B10C03836",
+      "bytes": 959
+    },
+    {
+      "path": "run.bat",
+      "before_sha256": "357143CBE02F3F1F62C4891FC455B989D29BC6E1F571C6769A6C894710DE5946",
+      "after_sha256": "54D113802D981779E28671410B9A16AD81BCFC1F6D618F2BE7B7742B1E718D16",
+      "bytes": 1425
+    },
+    {
+      "path": "schemas/iso20022/SOURCE.md",
+      "before_sha256": "2D7AEFDEBDFF36EA21285450516B19E8BDB699FBC1B4E678370F07D3DAE750EA",
+      "after_sha256": "D8BC5B8AD8EA1642248B9D6BFD360DB80A3D2BA62A418A13E1E0CB30B2D493D8",
+      "bytes": 1763
+    },
+    {
+      "path": "scripts/smoke.py",
+      "before_sha256": null,
+      "after_sha256": "ED3C70B17070A5BBC4BFB1AB3C60C74852999E896402123259A878A2B09B5299",
+      "bytes": 1353
+    },
+    {
+      "path": "tests/test_audit.py",
+      "before_sha256": null,
+      "after_sha256": "C8C9E0BB8086671AD0122B957A14FDE1C3AB6BE19297A1C42C0CAA874AFFCFAE",
+      "bytes": 5281
+    },
+    {
+      "path": "tests/test_phases.py",
+      "before_sha256": "B411C770B07F7AC696CF77453577BC7E0F63699A0C595BCCDCCA2A3689D7BB0F",
+      "after_sha256": "ED58A2F0A6C9AAB5A9F24AD671E01588EA0DA07971B226B5C09FA85B9BF2DE61",
+      "bytes": 10010
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "before_sha256": null,
+      "after_sha256": "FE335D019CB6551CAD4328F8F0FC8AFD64E88A4337231F2CD2365E0D2ABA0BF4",
+      "bytes": 3039
+    }
+  ],
+  "existing_venv": false
+}

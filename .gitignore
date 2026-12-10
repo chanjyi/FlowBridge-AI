@@ -1,0 +1,83 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+outputs/
+.env
+.streamlit/secrets.toml
+demo/build/
+.uv-cache/
+.python/
+.venv-launcher-check/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+run.bat
+.bat
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+video_production/
+
+# Local settings
+.vscode/
+
+# Large or confidential datasets
+data/raw/
+*.parquet
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+
+AGENTS.md
+# Backups written by the 10 December review
+_backup_before_review_*.zip
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Raw datasets
+data/raw/
+
+# Large video files
+*.mp4
+*.mov
+
+# Archives
+*.zip
+
+# Logs
+*.log
+
+# Build files
+dist/
+build/

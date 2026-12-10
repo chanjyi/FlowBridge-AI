@@ -1,0 +1,8 @@
+segment,area,target,target_value,deadline,latest_kpi,latest_kpi_value,kpi_year,source
+Retail,Cost,Global average cost of a cross-border retail payment,<= 1%,end-2027,Global average cost P2P / P2B / B2B,2.7% / 1.9% / 1.5%,2026,"Target: FSB (2021) via BIS Bulletin 119 https://www.bis.org/publ/bisbull119.pdf; KPI: FSB 2026 KPIs as summarised by FXC Intelligence https://www.fxcintel.com/research/reports/ct-retail-payments-g20-cross-border-roadmap-2026"
+Retail,Cost,No corridor above,3%,end-2027,,,,"FSB (2021) via BIS Bulletin 119"
+Retail,Speed,Share of payments crediting funds within one hour,75%,end-2027,Share delivered within one hour,32.9%,2026,"FSB (2021); KPI via FXC Intelligence 2026 summary"
+Retail,Speed,All remaining payments within one business day,100% within 1 business day,end-2027,Share delivered within one business day,59.8%,2026,"FSB (2021); KPI via FXC Intelligence 2026 summary"
+Retail,Transparency,All payment service providers disclose cost and speed,100%,end-2027,Share of services disclosing cost and speed,67.5%,2026,"FSB (2021); KPI via FXC Intelligence 2026 summary"
+Remittances,Cost,Global average cost of sending USD 200,<= 3%,end-2030,RPW global average cost (site last updated 18 Aug 2025),6.36%,2025,"Target: FSB (2021); KPI: https://remittanceprices.worldbank.org"
+Remittances,Cost,No corridor above,5%,end-2030,,,,"FSB (2021)"

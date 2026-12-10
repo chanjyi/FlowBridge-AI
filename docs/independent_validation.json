@@ -1,0 +1,4335 @@
+{
+  "rows": 12000,
+  "seeds": [
+    42,
+    7,
+    2026
+  ],
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "streamlit": "1.68.0"
+  },
+  "selection_policy": "Keep RF; model comparisons are diagnostic only. Paired comparisons use development windows, not final holdout.",
+  "paired_development": [
+    {
+      "seed": 42,
+      "fold": 1,
+      "train_rows": 3858,
+      "validation_rows": 1934,
+      "train_end": "2025-02-27 06:02:00+00:00",
+      "validation_start": "2025-02-27 06:23:00+00:00",
+      "validation_end": "2025-03-27 21:13:00+00:00",
+      "rf_mae": 21.4440594461696,
+      "lightgbm_mae": 20.740085014852667,
+      "rf_minus_lightgbm_mae": 0.7039744313169307,
+      "paired_daily_bootstrap_95pct": [
+        0.2444568830472208,
+        1.1832958872947235
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 0.5021524690000092,
+          "batch_inference_seconds": 0.027771902000040427
+        },
+        "LightGBM": {
+          "fit_seconds": 0.2104457070000194,
+          "batch_inference_seconds": 0.02186703000000989
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "train_rows": 5792,
+      "validation_rows": 1916,
+      "train_end": "2025-03-27 21:13:00+00:00",
+      "validation_start": "2025-03-27 21:30:00+00:00",
+      "validation_end": "2025-04-25 12:28:00+00:00",
+      "rf_mae": 22.831582415832667,
+      "lightgbm_mae": 21.865541714414082,
+      "rf_minus_lightgbm_mae": 0.9660407014185836,
+      "paired_daily_bootstrap_95pct": [
+        0.5355882724373496,
+        1.3889279848736225
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 0.7191833169999882,
+          "batch_inference_seconds": 0.028509699999972327
+        },
+        "LightGBM": {
+          "fit_seconds": 0.265383503999999,
+          "batch_inference_seconds": 0.02118964600003892
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "train_rows": 7708,
+      "validation_rows": 1892,
+      "train_end": "2025-04-25 12:28:00+00:00",
+      "validation_start": "2025-04-25 13:13:00+00:00",
+      "validation_end": "2025-05-24 03:47:00+00:00",
+      "rf_mae": 21.852450746088348,
+      "lightgbm_mae": 21.02927407054569,
+      "rf_minus_lightgbm_mae": 0.8231766755426596,
+      "paired_daily_bootstrap_95pct": [
+        0.41940015713289636,
+        1.192106085391679
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 0.9753327579999791,
+          "batch_inference_seconds": 0.027391772999976638
+        },
+        "LightGBM": {
+          "fit_seconds": 0.25547269399999095,
+          "batch_inference_seconds": 0.019304147000013927
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 1,
+      "train_rows": 3894,
+      "validation_rows": 1951,
+      "train_end": "2025-02-27 17:56:00+00:00",
+      "validation_start": "2025-02-27 18:36:00+00:00",
+      "validation_end": "2025-03-28 14:29:00+00:00",
+      "rf_mae": 21.298701564226185,
+      "lightgbm_mae": 20.867977762762045,
+      "rf_minus_lightgbm_mae": 0.4307238014641378,
+      "paired_daily_bootstrap_95pct": [
+        0.05637849071530963,
+        0.7759632798400313
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 0.4788069509999673,
+          "batch_inference_seconds": 0.02693992399997569
+        },
+        "LightGBM": {
+          "fit_seconds": 0.2086011509999821,
+          "batch_inference_seconds": 0.025170264999985648
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 2,
+      "train_rows": 5845,
+      "validation_rows": 1848,
+      "train_end": "2025-03-28 14:29:00+00:00",
+      "validation_start": "2025-03-28 15:30:00+00:00",
+      "validation_end": "2025-04-26 11:03:00+00:00",
+      "rf_mae": 21.782091875535876,
+      "lightgbm_mae": 21.304059974060984,
+      "rf_minus_lightgbm_mae": 0.4780319014748917,
+      "paired_daily_bootstrap_95pct": [
+        0.08540909865842211,
+        0.897749131969174
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 0.6946401489999516,
+          "batch_inference_seconds": 0.02692691800001512
+        },
+        "LightGBM": {
+          "fit_seconds": 0.22619231400000217,
+          "batch_inference_seconds": 0.019421281999996154
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "fold": 3,
+      "train_rows": 7693,
+      "validation_rows": 1907,
+      "train_end": "2025-04-26 11:03:00+00:00",
+      "validation_start": "2025-04-26 11:35:00+00:00",
+      "validation_end": "2025-05-25 07:45:00+00:00",
+      "rf_mae": 21.722992114857295,
+      "lightgbm_mae": 20.89082861685913,
+      "rf_minus_lightgbm_mae": 0.8321634979981621,
+      "paired_daily_bootstrap_95pct": [
+        0.42403196133959453,
+        1.2720673015753643
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 0.9593289130000358,
+          "batch_inference_seconds": 0.02739517300000216
+        },
+        "LightGBM": {
+          "fit_seconds": 0.2862801609999792,
+          "batch_inference_seconds": 0.020117405999997118
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 1,
+      "train_rows": 3836,
+      "validation_rows": 1923,
+      "train_end": "2025-02-27 18:56:00+00:00",
+      "validation_start": "2025-02-27 20:08:00+00:00",
+      "validation_end": "2025-03-28 16:44:00+00:00",
+      "rf_mae": 20.89471239295909,
+      "lightgbm_mae": 21.07320918725546,
+      "rf_minus_lightgbm_mae": -0.17849679429637436,
+      "paired_daily_bootstrap_95pct": [
+        -0.571974459579778,
+        0.16523652165516398
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 0.9237484929999482,
+          "batch_inference_seconds": 0.028422617000160244
+        },
+        "LightGBM": {
+          "fit_seconds": 7.217045314000188,
+          "batch_inference_seconds": 0.02665710900009799
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 2,
+      "train_rows": 5759,
+      "validation_rows": 1903,
+      "train_end": "2025-03-28 16:44:00+00:00",
+      "validation_start": "2025-03-28 16:58:00+00:00",
+      "validation_end": "2025-04-26 13:23:00+00:00",
+      "rf_mae": 21.91113606889678,
+      "lightgbm_mae": 20.976047734079643,
+      "rf_minus_lightgbm_mae": 0.9350883348171389,
+      "paired_daily_bootstrap_95pct": [
+        0.5398580684076555,
+        1.3453333717001177
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 1.3870498010001029,
+          "batch_inference_seconds": 0.02866355699984524
+        },
+        "LightGBM": {
+          "fit_seconds": 22.618196920999935,
+          "batch_inference_seconds": 0.04710072700004275
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 3,
+      "train_rows": 7662,
+      "validation_rows": 1937,
+      "train_end": "2025-04-26 13:23:00+00:00",
+      "validation_start": "2025-04-26 13:38:00+00:00",
+      "validation_end": "2025-05-25 10:22:00+00:00",
+      "rf_mae": 20.981328842023043,
+      "lightgbm_mae": 20.20483319923624,
+      "rf_minus_lightgbm_mae": 0.7764956427868013,
+      "paired_daily_bootstrap_95pct": [
+        0.2802371078296568,
+        1.2329321895457863
+      ],
+      "timing": {
+        "Random forest (current)": {
+          "fit_seconds": 1.764275821000183,
+          "batch_inference_seconds": 0.026787633000139977
+        },
+        "LightGBM": {
+          "fit_seconds": 211.73597686999983,
+          "batch_inference_seconds": 0.04066416099999515
+        }
+      }
+    }
+  ],
+  "anomaly_tests": [
+    {
+      "seed": 42,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.03625,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.9944459561026254,
+      "precision_at_k": 0.9722222222222222,
+      "recall_at_threshold": 1.0,
+      "precision_at_threshold": 0.41379310344827586,
+      "false_positive_rate": 0.021573604060913704,
+      "flagged": 87,
+      "recall_by_type": {
+        "fee_spike": 1.0,
+        "stalled_payment": 1.0,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.02875,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.3536852073490994,
+      "precision_at_k": 0.3611111111111111,
+      "recall_at_threshold": 0.4722222222222222,
+      "precision_at_threshold": 0.2463768115942029,
+      "false_positive_rate": 0.021996615905245348,
+      "flagged": 69,
+      "recall_by_type": {
+        "fee_spike": 0.25,
+        "stalled_payment": 0.16666666666666666,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.03375,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.6552227957867445,
+      "precision_at_k": 0.5555555555555556,
+      "recall_at_threshold": 0.7777777777777778,
+      "precision_at_threshold": 0.345679012345679,
+      "false_positive_rate": 0.02241962774957699,
+      "flagged": 81,
+      "recall_by_type": {
+        "fee_spike": 0.5833333333333334,
+        "stalled_payment": 0.75,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.02125,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.012143006846991843,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.021573604060913704,
+      "flagged": 51,
+      "recall_by_type": {
+        "contextual_duration": 0.0
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.021666666666666667,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.012289650087297606,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.021996615905245348,
+      "flagged": 52,
+      "recall_by_type": {
+        "contextual_duration": 0.0
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.022083333333333333,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.012048360420489164,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.02241962774957699,
+      "flagged": 53,
+      "recall_by_type": {
+        "contextual_duration": 0.0
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2400,
+      "injected": 32,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.02125,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.022194412118230908,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.03125,
+      "precision_at_threshold": 0.0196078431372549,
+      "false_positive_rate": 0.021114864864864864,
+      "flagged": 51,
+      "recall_by_type": {
+        "corridor_drift": 0.03125
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2400,
+      "injected": 32,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.022083333333333333,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.03237248934951504,
+      "precision_at_k": 0.0625,
+      "recall_at_threshold": 0.09375,
+      "precision_at_threshold": 0.05660377358490566,
+      "false_positive_rate": 0.021114864864864864,
+      "flagged": 53,
+      "recall_by_type": {
+        "corridor_drift": 0.09375
+      }
+    },
+    {
+      "seed": 42,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2400,
+      "injected": 32,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.0225,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.022769956685928648,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0625,
+      "precision_at_threshold": 0.037037037037037035,
+      "false_positive_rate": 0.02195945945945946,
+      "flagged": 54,
+      "recall_by_type": {
+        "corridor_drift": 0.0625
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.03333333333333333,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.9984776443109777,
+      "precision_at_k": 0.9722222222222222,
+      "recall_at_threshold": 1.0,
+      "precision_at_threshold": 0.45,
+      "false_positive_rate": 0.018612521150592216,
+      "flagged": 80,
+      "recall_by_type": {
+        "fee_spike": 1.0,
+        "stalled_payment": 1.0,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.030416666666666668,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.47346713676900387,
+      "precision_at_k": 0.4166666666666667,
+      "recall_at_threshold": 0.5,
+      "precision_at_threshold": 0.2465753424657534,
+      "false_positive_rate": 0.023265651438240272,
+      "flagged": 73,
+      "recall_by_type": {
+        "fee_spike": 0.16666666666666666,
+        "stalled_payment": 0.3333333333333333,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.03666666666666667,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.7052351782842039,
+      "precision_at_k": 0.6388888888888888,
+      "recall_at_threshold": 0.8055555555555556,
+      "precision_at_threshold": 0.32954545454545453,
+      "false_positive_rate": 0.024957698815566837,
+      "flagged": 88,
+      "recall_by_type": {
+        "fee_spike": 0.5,
+        "stalled_payment": 0.9166666666666666,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.018333333333333333,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.012522099140190833,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.018612521150592216,
+      "flagged": 44,
+      "recall_by_type": {
+        "contextual_duration": 0.0
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.022916666666666665,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.014887052675333717,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.023265651438240272,
+      "flagged": 55,
+      "recall_by_type": {
+        "contextual_duration": 0.0
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2400,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.024583333333333332,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.01361114744767614,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.024957698815566837,
+      "flagged": 59,
+      "recall_by_type": {
+        "contextual_duration": 0.0
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2400,
+      "injected": 30,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.01875,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.018597697349501244,
+      "precision_at_k": 0.03333333333333333,
+      "recall_at_threshold": 0.06666666666666667,
+      "precision_at_threshold": 0.044444444444444446,
+      "false_positive_rate": 0.018143459915611813,
+      "flagged": 45,
+      "recall_by_type": {
+        "corridor_drift": 0.06666666666666667
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2400,
+      "injected": 30,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.024166666666666666,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.013977432211581096,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.03333333333333333,
+      "precision_at_threshold": 0.017241379310344827,
+      "false_positive_rate": 0.024050632911392405,
+      "flagged": 58,
+      "recall_by_type": {
+        "corridor_drift": 0.03333333333333333
+      }
+    },
+    {
+      "seed": 7,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2400,
+      "injected": 30,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.025,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.016441417662681562,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.02531645569620253,
+      "flagged": 60,
+      "recall_by_type": {
+        "corridor_drift": 0.0
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2401,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.03248646397334444,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 1.0,
+      "precision_at_k": 1.0,
+      "recall_at_threshold": 1.0,
+      "precision_at_threshold": 0.46153846153846156,
+      "false_positive_rate": 0.017758985200845664,
+      "flagged": 78,
+      "recall_by_type": {
+        "fee_spike": 1.0,
+        "stalled_payment": 1.0,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2401,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.024156601416076635,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.4508355890950778,
+      "precision_at_k": 0.3888888888888889,
+      "recall_at_threshold": 0.4444444444444444,
+      "precision_at_threshold": 0.27586206896551724,
+      "false_positive_rate": 0.017758985200845664,
+      "flagged": 58,
+      "recall_by_type": {
+        "fee_spike": 0.0,
+        "stalled_payment": 0.3333333333333333,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "extreme",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2401,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.03165347771761766,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.6622102015362844,
+      "precision_at_k": 0.5833333333333334,
+      "recall_at_threshold": 0.8333333333333334,
+      "precision_at_threshold": 0.39473684210526316,
+      "false_positive_rate": 0.01945031712473573,
+      "flagged": 76,
+      "recall_by_type": {
+        "fee_spike": 0.5833333333333334,
+        "stalled_payment": 0.9166666666666666,
+        "unusual_size": 1.0
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2401,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.01749271137026239,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.012590336445092304,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.017758985200845664,
+      "flagged": 42,
+      "recall_by_type": {
+        "contextual_duration": 0.0
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2401,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.01790920449812578,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.015075164402309807,
+      "precision_at_k": 0.027777777777777776,
+      "recall_at_threshold": 0.027777777777777776,
+      "precision_at_threshold": 0.023255813953488372,
+      "false_positive_rate": 0.017758985200845664,
+      "flagged": 43,
+      "recall_by_type": {
+        "contextual_duration": 0.027777777777777776
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "contextual",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2401,
+      "injected": 36,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.019575177009579343,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.013646609711017657,
+      "precision_at_k": 0.027777777777777776,
+      "recall_at_threshold": 0.027777777777777776,
+      "precision_at_threshold": 0.02127659574468085,
+      "false_positive_rate": 0.01945031712473573,
+      "flagged": 47,
+      "recall_by_type": {
+        "contextual_duration": 0.027777777777777776
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "robust_z",
+      "test_rows": 2401,
+      "injected": 26,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.01749271137026239,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.011385445819432896,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.01768421052631579,
+      "flagged": 42,
+      "recall_by_type": {
+        "corridor_drift": 0.0
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "isolation_forest",
+      "test_rows": 2401,
+      "injected": 26,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.01790920449812578,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.011937143879778001,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.038461538461538464,
+      "precision_at_threshold": 0.023255813953488372,
+      "false_positive_rate": 0.01768421052631579,
+      "flagged": 43,
+      "recall_by_type": {
+        "corridor_drift": 0.038461538461538464
+      }
+    },
+    {
+      "seed": 2026,
+      "suite": "temporal",
+      "data_origin": "synthetic",
+      "method": "ensemble",
+      "test_rows": 2401,
+      "injected": 26,
+      "flag_rate_target": 0.02,
+      "observed_flag_rate": 0.019575177009579343,
+      "average_precision_definition": "sklearn average_precision_score (not trapezoidal PR area)",
+      "pr_auc": 0.011060294143742194,
+      "precision_at_k": 0.0,
+      "recall_at_threshold": 0.0,
+      "precision_at_threshold": 0.0,
+      "false_positive_rate": 0.019789473684210527,
+      "flagged": 47,
+      "recall_by_type": {
+        "corridor_drift": 0.0
+      }
+    }
+  ],
+  "holdout": [
+    {
+      "seed": 42,
+      "dataset_sha256": "c1260682656beb0e1c6bcba95714d40050ee187bcc87369105ba1a59e002ef04",
+      "nulls": 0,
+      "duplicate_ids": 0,
+      "metrics": {
+        "data_origin": "synthetic",
+        "train_rows": 9600,
+        "test_rows": 2400,
+        "train_end": "2025-05-24 03:47:00+00:00",
+        "test_start": "2025-05-24 04:40:00+00:00",
+        "duration": {
+          "mae": 21.287141904145763,
+          "rmse": 28.984969980389042,
+          "baseline_mae": 50.274875,
+          "baseline_rmse": 63.34811620061536
+        },
+        "fee": {
+          "mae": 1.6631557738363916,
+          "rmse": 2.090668165851655,
+          "baseline_mae": 5.505725,
+          "baseline_rmse": 6.952175714599472
+        },
+        "delay": {
+          "f1": 0.9085439229843562,
+          "precision": 0.8919078558771412,
+          "recall": 0.9258123850398529,
+          "pr_auc": 0.9690306514843703,
+          "brier": 0.09670517148612073,
+          "baseline_f1": 0.8092284792855371,
+          "baseline_pr_auc": 0.6795833333333333,
+          "baseline_brier": 0.21810138888888886,
+          "test_prevalence": 0.6795833333333333,
+          "threshold": 0.5,
+          "reliability": {
+            "mean_predicted": [
+              0.10259316119521021,
+              0.26482967491034426,
+              0.4276255137263111,
+              0.5933703805132496,
+              0.7287823610085251,
+              0.8196841225386216,
+              0.8948401942046277,
+              0.9383804608893769,
+              0.9609475022025824,
+              0.979080912349564
+            ],
+            "observed_rate": [
+              0.0375,
+              0.1625,
+              0.3375,
+              0.625,
+              0.8083333333333333,
+              0.8875,
+              0.9541666666666667,
+              0.9875,
+              0.9958333333333333,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "reliability_fit_window": {
+            "mean_predicted": [
+              0.1174053453038799,
+              0.2836023046555072,
+              0.443809191982832,
+              0.6024973942527665,
+              0.7308351425718413,
+              0.8130262218026661,
+              0.8865939679321915,
+              0.9291557814197999,
+              0.9556679820910708,
+              0.9754284666424433
+            ],
+            "observed_rate": [
+              0.04583333333333333,
+              0.15416666666666667,
+              0.3333333333333333,
+              0.6416666666666667,
+              0.8,
+              0.8833333333333333,
+              0.9541666666666667,
+              0.9916666666666667,
+              0.9916666666666667,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "reliability_calibrated": {
+            "mean_predicted": [
+              0.024718054150246995,
+              0.1291431752824421,
+              0.3288720761799929,
+              0.5926621407364006,
+              0.7984481973432129,
+              0.8989364987781576,
+              0.9605976227620631,
+              0.9835600829892807,
+              0.9929761077619936,
+              0.9974471590415921
+            ],
+            "observed_rate": [
+              0.04583333333333333,
+              0.15416666666666667,
+              0.3333333333333333,
+              0.6416666666666667,
+              0.8,
+              0.8833333333333333,
+              0.9541666666666667,
+              0.9916666666666667,
+              0.9916666666666667,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "calibration": {
+            "method_used_in_app": "platt",
+            "fit_rows": 8160,
+            "calibration_rows": 1440,
+            "calibration_window_start": "2025-05-02 09:37:00+00:00",
+            "scores": {
+              "raw_full_train": {
+                "brier": 0.09670517148612073,
+                "log_loss": 0.3182032176790955,
+                "ece": 0.06007957494586519,
+                "pr_auc": 0.9690306514843703
+              },
+              "raw_fit_window": {
+                "brier": 0.09932086342841845,
+                "log_loss": 0.3271943724119319,
+                "ece": 0.06807785518961056,
+                "pr_auc": 0.9673175385630969
+              },
+              "platt": {
+                "brier": 0.0940682589470584,
+                "log_loss": 0.3028699460734459,
+                "ece": 0.013515934357904557,
+                "pr_auc": 0.9673175385630969
+              },
+              "isotonic": {
+                "brier": 0.09492507055960615,
+                "log_loss": 0.3260106349898843,
+                "ece": 0.021483891196582575,
+                "pr_auc": 0.9587899493600207
+              }
+            }
+          }
+        },
+        "intervals": {
+          "duration": {
+            "nominal": 0.8,
+            "cqr_coverage": 0.7995833333333333,
+            "qr_coverage_uncorrected": 0.6995833333333333,
+            "mean_width": 66.11398871335761,
+            "conformal_correction": 6.641809494754426
+          },
+          "fee": {
+            "nominal": 0.8,
+            "cqr_coverage": 0.8116666666666666,
+            "qr_coverage_uncorrected": 0.7333333333333333,
+            "mean_width": 5.406744769843021,
+            "conformal_correction": 0.4039139639600684
+          }
+        },
+        "ood": {
+          "method": "IsolationForest on numeric inputs, flag below training 1st percentile",
+          "test_flag_rate": 0.00875
+        }
+      },
+      "generator_aware_reference_mae": 19.618453887315777,
+      "generator_aware_reference_note": "Uses known simulator equation plus training residual median; explicitly not independent real-world validation.",
+      "concept_shift": {
+        "duration_mae": 43.680053402921274,
+        "fee_mae": 7.354775571090452,
+        "duration_interval_coverage": 0.47625,
+        "delay_average_precision": 0.9475619199473481,
+        "delay_brier": 0.1418600726741337
+      },
+      "subgroups": {
+        "source": [
+          {
+            "source": "AU",
+            "rows": 195,
+            "duration_mae": 21.364366719097788,
+            "interval_coverage": 0.7846153846153846
+          },
+          {
+            "source": "DE",
+            "rows": 199,
+            "duration_mae": 22.370967691972115,
+            "interval_coverage": 0.7236180904522613
+          },
+          {
+            "source": "GB",
+            "rows": 181,
+            "duration_mae": 23.604670935395387,
+            "interval_coverage": 0.7734806629834254
+          },
+          {
+            "source": "HK",
+            "rows": 210,
+            "duration_mae": 19.709872034997424,
+            "interval_coverage": 0.8285714285714286
+          },
+          {
+            "source": "ID",
+            "rows": 212,
+            "duration_mae": 18.90219229110191,
+            "interval_coverage": 0.8632075471698113
+          },
+          {
+            "source": "IN",
+            "rows": 202,
+            "duration_mae": 20.308848542684267,
+            "interval_coverage": 0.806930693069307
+          },
+          {
+            "source": "JP",
+            "rows": 241,
+            "duration_mae": 22.330629547192466,
+            "interval_coverage": 0.8174273858921162
+          },
+          {
+            "source": "MY",
+            "rows": 180,
+            "duration_mae": 20.690282997404452,
+            "interval_coverage": 0.8388888888888889
+          },
+          {
+            "source": "PH",
+            "rows": 203,
+            "duration_mae": 20.61564522665726,
+            "interval_coverage": 0.8177339901477833
+          },
+          {
+            "source": "SG",
+            "rows": 192,
+            "duration_mae": 22.152830312169314,
+            "interval_coverage": 0.8072916666666666
+          },
+          {
+            "source": "TH",
+            "rows": 183,
+            "duration_mae": 23.69376544210637,
+            "interval_coverage": 0.7213114754098361
+          },
+          {
+            "source": "US",
+            "rows": 202,
+            "duration_mae": 20.147943632534034,
+            "interval_coverage": 0.7970297029702971
+          }
+        ],
+        "destination": [
+          {
+            "destination": "AU",
+            "rows": 227,
+            "duration_mae": 22.035085499682584,
+            "interval_coverage": 0.775330396475771
+          },
+          {
+            "destination": "DE",
+            "rows": 199,
+            "duration_mae": 20.939826516018112,
+            "interval_coverage": 0.8391959798994975
+          },
+          {
+            "destination": "GB",
+            "rows": 222,
+            "duration_mae": 21.899635211616665,
+            "interval_coverage": 0.7837837837837838
+          },
+          {
+            "destination": "HK",
+            "rows": 210,
+            "duration_mae": 19.97715458144508,
+            "interval_coverage": 0.8380952380952381
+          },
+          {
+            "destination": "ID",
+            "rows": 176,
+            "duration_mae": 19.9673873080327,
+            "interval_coverage": 0.8011363636363636
+          },
+          {
+            "destination": "IN",
+            "rows": 189,
+            "duration_mae": 21.62745323245727,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "destination": "JP",
+            "rows": 184,
+            "duration_mae": 17.790360275812333,
+            "interval_coverage": 0.8695652173913043
+          },
+          {
+            "destination": "MY",
+            "rows": 194,
+            "duration_mae": 21.516799646529744,
+            "interval_coverage": 0.8092783505154639
+          },
+          {
+            "destination": "PH",
+            "rows": 209,
+            "duration_mae": 24.156264271013455,
+            "interval_coverage": 0.7559808612440191
+          },
+          {
+            "destination": "SG",
+            "rows": 196,
+            "duration_mae": 24.412737412384875,
+            "interval_coverage": 0.7346938775510204
+          },
+          {
+            "destination": "TH",
+            "rows": 207,
+            "duration_mae": 19.970211384542264,
+            "interval_coverage": 0.8357487922705314
+          },
+          {
+            "destination": "US",
+            "rows": 187,
+            "duration_mae": 20.568478258598915,
+            "interval_coverage": 0.7807486631016043
+          }
+        ],
+        "corridor": [
+          {
+            "corridor": "AU>DE",
+            "rows": 20,
+            "duration_mae": 17.94641645235628,
+            "interval_coverage": 0.7
+          },
+          {
+            "corridor": "AU>GB",
+            "rows": 25,
+            "duration_mae": 17.70939388795334,
+            "interval_coverage": 0.92
+          },
+          {
+            "corridor": "AU>HK",
+            "rows": 22,
+            "duration_mae": 18.815531235528077,
+            "interval_coverage": 0.8636363636363636
+          },
+          {
+            "corridor": "AU>ID",
+            "rows": 13,
+            "duration_mae": 19.26318937411742,
+            "interval_coverage": 0.8461538461538461
+          },
+          {
+            "corridor": "AU>IN",
+            "rows": 16,
+            "duration_mae": 17.41517860603242,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "AU>JP",
+            "rows": 12,
+            "duration_mae": 16.118209849893596,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "AU>MY",
+            "rows": 21,
+            "duration_mae": 35.17440165269444,
+            "interval_coverage": 0.6190476190476191
+          },
+          {
+            "corridor": "AU>PH",
+            "rows": 18,
+            "duration_mae": 24.048887728167948,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "AU>SG",
+            "rows": 16,
+            "duration_mae": 24.019472147151642,
+            "interval_coverage": 0.625
+          },
+          {
+            "corridor": "AU>TH",
+            "rows": 17,
+            "duration_mae": 23.032967165096892,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "AU>US",
+            "rows": 15,
+            "duration_mae": 18.703293270869597,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "DE>AU",
+            "rows": 16,
+            "duration_mae": 25.559006014858507,
+            "interval_coverage": 0.6875
+          },
+          {
+            "corridor": "DE>GB",
+            "rows": 17,
+            "duration_mae": 15.883587864197084,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "DE>HK",
+            "rows": 19,
+            "duration_mae": 24.2254837192818,
+            "interval_coverage": 0.6842105263157895
+          },
+          {
+            "corridor": "DE>ID",
+            "rows": 22,
+            "duration_mae": 19.61574218268694,
+            "interval_coverage": 0.7727272727272727
+          },
+          {
+            "corridor": "DE>IN",
+            "rows": 13,
+            "duration_mae": 23.228326063023868,
+            "interval_coverage": 0.6923076923076923
+          },
+          {
+            "corridor": "DE>JP",
+            "rows": 21,
+            "duration_mae": 25.241780478260413,
+            "interval_coverage": 0.7142857142857143
+          },
+          {
+            "corridor": "DE>MY",
+            "rows": 14,
+            "duration_mae": 17.99176594333331,
+            "interval_coverage": 0.7857142857142857
+          },
+          {
+            "corridor": "DE>PH",
+            "rows": 23,
+            "duration_mae": 21.67567622581531,
+            "interval_coverage": 0.7391304347826086
+          },
+          {
+            "corridor": "DE>SG",
+            "rows": 20,
+            "duration_mae": 28.674680361853696,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "DE>TH",
+            "rows": 15,
+            "duration_mae": 21.13446288035308,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "DE>US",
+            "rows": 19,
+            "duration_mae": 21.476079283280534,
+            "interval_coverage": 0.6842105263157895
+          },
+          {
+            "corridor": "GB>AU",
+            "rows": 23,
+            "duration_mae": 27.163824796795694,
+            "interval_coverage": 0.6521739130434783
+          },
+          {
+            "corridor": "GB>DE",
+            "rows": 10,
+            "duration_mae": 26.917302219914166,
+            "interval_coverage": 0.7
+          },
+          {
+            "corridor": "GB>HK",
+            "rows": 14,
+            "duration_mae": 13.729755799805156,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "GB>ID",
+            "rows": 22,
+            "duration_mae": 20.107479260105606,
+            "interval_coverage": 0.8636363636363636
+          },
+          {
+            "corridor": "GB>IN",
+            "rows": 20,
+            "duration_mae": 25.965257740951085,
+            "interval_coverage": 0.65
+          },
+          {
+            "corridor": "GB>JP",
+            "rows": 13,
+            "duration_mae": 22.4675138913355,
+            "interval_coverage": 0.9230769230769231
+          },
+          {
+            "corridor": "GB>MY",
+            "rows": 18,
+            "duration_mae": 24.999638485747727,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "GB>PH",
+            "rows": 15,
+            "duration_mae": 25.056279172079325,
+            "interval_coverage": 0.8666666666666667
+          },
+          {
+            "corridor": "GB>SG",
+            "rows": 13,
+            "duration_mae": 31.093923557046633,
+            "interval_coverage": 0.7692307692307693
+          },
+          {
+            "corridor": "GB>TH",
+            "rows": 21,
+            "duration_mae": 23.802687631390963,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "GB>US",
+            "rows": 12,
+            "duration_mae": 16.88544663580655,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "HK>AU",
+            "rows": 20,
+            "duration_mae": 19.04308297854171,
+            "interval_coverage": 0.85
+          },
+          {
+            "corridor": "HK>DE",
+            "rows": 26,
+            "duration_mae": 20.65300341393385,
+            "interval_coverage": 0.9230769230769231
+          },
+          {
+            "corridor": "HK>GB",
+            "rows": 21,
+            "duration_mae": 21.002364838370585,
+            "interval_coverage": 0.9047619047619048
+          },
+          {
+            "corridor": "HK>ID",
+            "rows": 17,
+            "duration_mae": 16.35728350734349,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "HK>IN",
+            "rows": 14,
+            "duration_mae": 21.290517532748943,
+            "interval_coverage": 0.7142857142857143
+          },
+          {
+            "corridor": "HK>JP",
+            "rows": 16,
+            "duration_mae": 16.05242787064257,
+            "interval_coverage": 0.9375
+          },
+          {
+            "corridor": "HK>MY",
+            "rows": 21,
+            "duration_mae": 22.146327133003435,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "HK>PH",
+            "rows": 19,
+            "duration_mae": 24.431790687056477,
+            "interval_coverage": 0.631578947368421
+          },
+          {
+            "corridor": "HK>SG",
+            "rows": 21,
+            "duration_mae": 21.011486563357614,
+            "interval_coverage": 0.7142857142857143
+          },
+          {
+            "corridor": "HK>TH",
+            "rows": 18,
+            "duration_mae": 17.659551899890634,
+            "interval_coverage": 0.9444444444444444
+          },
+          {
+            "corridor": "HK>US",
+            "rows": 17,
+            "duration_mae": 15.22433891301594,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "ID>AU",
+            "rows": 22,
+            "duration_mae": 18.477427240276345,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "ID>DE",
+            "rows": 24,
+            "duration_mae": 21.46258732762804,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "ID>GB",
+            "rows": 16,
+            "duration_mae": 23.276580677503258,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "ID>HK",
+            "rows": 17,
+            "duration_mae": 17.406295947934236,
+            "interval_coverage": 0.8823529411764706
+          },
+          {
+            "corridor": "ID>IN",
+            "rows": 25,
+            "duration_mae": 19.49540613807198,
+            "interval_coverage": 0.88
+          },
+          {
+            "corridor": "ID>JP",
+            "rows": 24,
+            "duration_mae": 13.283058098459113,
+            "interval_coverage": 0.9166666666666666
+          },
+          {
+            "corridor": "ID>MY",
+            "rows": 21,
+            "duration_mae": 17.298517875772045,
+            "interval_coverage": 0.9523809523809523
+          },
+          {
+            "corridor": "ID>PH",
+            "rows": 15,
+            "duration_mae": 23.81031705823742,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "ID>SG",
+            "rows": 11,
+            "duration_mae": 21.875071633448165,
+            "interval_coverage": 0.6363636363636364
+          },
+          {
+            "corridor": "ID>TH",
+            "rows": 20,
+            "duration_mae": 14.050436660232275,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "ID>US",
+            "rows": 17,
+            "duration_mae": 21.711191079844113,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "IN>AU",
+            "rows": 24,
+            "duration_mae": 26.75650346012134,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "IN>DE",
+            "rows": 14,
+            "duration_mae": 19.966506477370615,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "IN>GB",
+            "rows": 22,
+            "duration_mae": 24.088503104963717,
+            "interval_coverage": 0.6363636363636364
+          },
+          {
+            "corridor": "IN>HK",
+            "rows": 23,
+            "duration_mae": 18.53557123919768,
+            "interval_coverage": 0.9565217391304348
+          },
+          {
+            "corridor": "IN>ID",
+            "rows": 14,
+            "duration_mae": 16.444089280714447,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "IN>JP",
+            "rows": 20,
+            "duration_mae": 14.301213826865142,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "IN>MY",
+            "rows": 10,
+            "duration_mae": 17.466627566784993,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "IN>PH",
+            "rows": 16,
+            "duration_mae": 25.51717386096377,
+            "interval_coverage": 0.625
+          },
+          {
+            "corridor": "IN>SG",
+            "rows": 23,
+            "duration_mae": 19.862219808521342,
+            "interval_coverage": 0.6956521739130435
+          },
+          {
+            "corridor": "IN>TH",
+            "rows": 21,
+            "duration_mae": 17.028691524803328,
+            "interval_coverage": 0.9047619047619048
+          },
+          {
+            "corridor": "IN>US",
+            "rows": 15,
+            "duration_mae": 20.7212575705291,
+            "interval_coverage": 0.8666666666666667
+          },
+          {
+            "corridor": "JP>AU",
+            "rows": 32,
+            "duration_mae": 21.924622378177414,
+            "interval_coverage": 0.84375
+          },
+          {
+            "corridor": "JP>DE",
+            "rows": 14,
+            "duration_mae": 18.436394194735602,
+            "interval_coverage": 0.9285714285714286
+          },
+          {
+            "corridor": "JP>GB",
+            "rows": 23,
+            "duration_mae": 28.94418081780675,
+            "interval_coverage": 0.6521739130434783
+          },
+          {
+            "corridor": "JP>HK",
+            "rows": 19,
+            "duration_mae": 17.55450927545419,
+            "interval_coverage": 0.8947368421052632
+          },
+          {
+            "corridor": "JP>ID",
+            "rows": 13,
+            "duration_mae": 28.317336798212708,
+            "interval_coverage": 0.8461538461538461
+          },
+          {
+            "corridor": "JP>IN",
+            "rows": 22,
+            "duration_mae": 21.892035658331277,
+            "interval_coverage": 0.7272727272727273
+          },
+          {
+            "corridor": "JP>MY",
+            "rows": 20,
+            "duration_mae": 19.493443773450245,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "JP>PH",
+            "rows": 29,
+            "duration_mae": 20.8261592673765,
+            "interval_coverage": 0.8620689655172413
+          },
+          {
+            "corridor": "JP>SG",
+            "rows": 28,
+            "duration_mae": 23.581016654627813,
+            "interval_coverage": 0.8214285714285714
+          },
+          {
+            "corridor": "JP>TH",
+            "rows": 19,
+            "duration_mae": 20.02097406383763,
+            "interval_coverage": 0.8947368421052632
+          },
+          {
+            "corridor": "JP>US",
+            "rows": 22,
+            "duration_mae": 24.47671910803424,
+            "interval_coverage": 0.6818181818181818
+          },
+          {
+            "corridor": "MY>AU",
+            "rows": 11,
+            "duration_mae": 19.436192079482044,
+            "interval_coverage": 0.9090909090909091
+          },
+          {
+            "corridor": "MY>DE",
+            "rows": 21,
+            "duration_mae": 20.487773926051656,
+            "interval_coverage": 0.9523809523809523
+          },
+          {
+            "corridor": "MY>GB",
+            "rows": 16,
+            "duration_mae": 21.016369413857472,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "MY>HK",
+            "rows": 17,
+            "duration_mae": 25.776575583033384,
+            "interval_coverage": 0.6470588235294118
+          },
+          {
+            "corridor": "MY>ID",
+            "rows": 14,
+            "duration_mae": 19.574658756511894,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "MY>IN",
+            "rows": 17,
+            "duration_mae": 13.31724076110482,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "MY>JP",
+            "rows": 10,
+            "duration_mae": 14.824666227465022,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "MY>PH",
+            "rows": 22,
+            "duration_mae": 18.035591927283193,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "MY>SG",
+            "rows": 18,
+            "duration_mae": 25.49762462142011,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "MY>TH",
+            "rows": 16,
+            "duration_mae": 21.345747867294737,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "MY>US",
+            "rows": 18,
+            "duration_mae": 25.543814967278923,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "PH>AU",
+            "rows": 21,
+            "duration_mae": 19.61641837133828,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "PH>DE",
+            "rows": 17,
+            "duration_mae": 27.341650292780887,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "PH>GB",
+            "rows": 21,
+            "duration_mae": 16.70180974135275,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "PH>HK",
+            "rows": 19,
+            "duration_mae": 23.151355418829656,
+            "interval_coverage": 0.7894736842105263
+          },
+          {
+            "corridor": "PH>ID",
+            "rows": 11,
+            "duration_mae": 15.408668407176332,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "PH>IN",
+            "rows": 16,
+            "duration_mae": 23.539434243071394,
+            "interval_coverage": 0.6875
+          },
+          {
+            "corridor": "PH>JP",
+            "rows": 23,
+            "duration_mae": 18.274011966864997,
+            "interval_coverage": 0.8695652173913043
+          },
+          {
+            "corridor": "PH>MY",
+            "rows": 18,
+            "duration_mae": 19.048284991557423,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "PH>SG",
+            "rows": 20,
+            "duration_mae": 24.621840525956816,
+            "interval_coverage": 0.85
+          },
+          {
+            "corridor": "PH>TH",
+            "rows": 18,
+            "duration_mae": 16.12009158768228,
+            "interval_coverage": 0.9444444444444444
+          },
+          {
+            "corridor": "PH>US",
+            "rows": 19,
+            "duration_mae": 22.405958850444513,
+            "interval_coverage": 0.7368421052631579
+          },
+          {
+            "corridor": "SG>AU",
+            "rows": 20,
+            "duration_mae": 25.626872745254918,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "SG>DE",
+            "rows": 10,
+            "duration_mae": 23.616999939720593,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "SG>GB",
+            "rows": 18,
+            "duration_mae": 28.243375694855686,
+            "interval_coverage": 0.7222222222222222
+          },
+          {
+            "corridor": "SG>HK",
+            "rows": 20,
+            "duration_mae": 21.170225192179494,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "SG>ID",
+            "rows": 12,
+            "duration_mae": 20.79440822578115,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "SG>IN",
+            "rows": 17,
+            "duration_mae": 20.670336709281678,
+            "interval_coverage": 0.8823529411764706
+          },
+          {
+            "corridor": "SG>JP",
+            "rows": 23,
+            "duration_mae": 16.405995882764014,
+            "interval_coverage": 0.9565217391304348
+          },
+          {
+            "corridor": "SG>MY",
+            "rows": 17,
+            "duration_mae": 17.749022866746227,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "SG>PH",
+            "rows": 17,
+            "duration_mae": 31.895374080685997,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "SG>TH",
+            "rows": 21,
+            "duration_mae": 20.57018953884555,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "SG>US",
+            "rows": 17,
+            "duration_mae": 18.744437811198402,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "TH>AU",
+            "rows": 23,
+            "duration_mae": 17.744968214497295,
+            "interval_coverage": 0.6956521739130435
+          },
+          {
+            "corridor": "TH>DE",
+            "rows": 22,
+            "duration_mae": 18.956721394769133,
+            "interval_coverage": 0.7272727272727273
+          },
+          {
+            "corridor": "TH>GB",
+            "rows": 20,
+            "duration_mae": 25.625299968056368,
+            "interval_coverage": 0.6
+          },
+          {
+            "corridor": "TH>HK",
+            "rows": 20,
+            "duration_mae": 20.79800355051475,
+            "interval_coverage": 0.85
+          },
+          {
+            "corridor": "TH>ID",
+            "rows": 15,
+            "duration_mae": 26.610921343145026,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "TH>IN",
+            "rows": 16,
+            "duration_mae": 28.086780971543725,
+            "interval_coverage": 0.6875
+          },
+          {
+            "corridor": "TH>JP",
+            "rows": 11,
+            "duration_mae": 22.092853410944933,
+            "interval_coverage": 0.7272727272727273
+          },
+          {
+            "corridor": "TH>MY",
+            "rows": 14,
+            "duration_mae": 21.128195134145482,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "TH>PH",
+            "rows": 11,
+            "duration_mae": 40.48540754613984,
+            "interval_coverage": 0.6363636363636364
+          },
+          {
+            "corridor": "TH>SG",
+            "rows": 15,
+            "duration_mae": 31.72572018053636,
+            "interval_coverage": 0.6
+          },
+          {
+            "corridor": "TH>US",
+            "rows": 16,
+            "duration_mae": 17.107321569362146,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "US>AU",
+            "rows": 15,
+            "duration_mae": 19.38191075676426,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "US>DE",
+            "rows": 21,
+            "duration_mae": 19.09210256666716,
+            "interval_coverage": 0.9047619047619048
+          },
+          {
+            "corridor": "US>GB",
+            "rows": 23,
+            "duration_mae": 18.77992693328122,
+            "interval_coverage": 0.9130434782608695
+          },
+          {
+            "corridor": "US>HK",
+            "rows": 20,
+            "duration_mae": 17.777852224247432,
+            "interval_coverage": 0.85
+          },
+          {
+            "corridor": "US>ID",
+            "rows": 23,
+            "duration_mae": 18.31626481524045,
+            "interval_coverage": 0.7391304347826086
+          },
+          {
+            "corridor": "US>IN",
+            "rows": 13,
+            "duration_mae": 24.36822813658369,
+            "interval_coverage": 0.7692307692307693
+          },
+          {
+            "corridor": "US>JP",
+            "rows": 11,
+            "duration_mae": 18.844359522981957,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "US>MY",
+            "rows": 20,
+            "duration_mae": 20.022216699408283,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "US>PH",
+            "rows": 24,
+            "duration_mae": 21.810769521810133,
+            "interval_coverage": 0.7083333333333334
+          },
+          {
+            "corridor": "US>SG",
+            "rows": 11,
+            "duration_mae": 17.874907350688716,
+            "interval_coverage": 0.9090909090909091
+          },
+          {
+            "corridor": "US>TH",
+            "rows": 21,
+            "duration_mae": 24.99288761532758,
+            "interval_coverage": 0.6666666666666666
+          }
+        ],
+        "amount_band": [
+          {
+            "amount_band": "(0.0, 1000.0]",
+            "rows": 411,
+            "duration_mae": 21.573272627431813,
+            "interval_coverage": 0.7980535279805353
+          },
+          {
+            "amount_band": "(1000.0, 10000.0]",
+            "rows": 1454,
+            "duration_mae": 21.43040489365406,
+            "interval_coverage": 0.7998624484181568
+          },
+          {
+            "amount_band": "(10000.0, 50000.0]",
+            "rows": 487,
+            "duration_mae": 20.306815446607413,
+            "interval_coverage": 0.8069815195071869
+          },
+          {
+            "amount_band": "(50000.0, inf]",
+            "rows": 48,
+            "duration_mae": 24.44370171259457,
+            "interval_coverage": 0.7291666666666666
+          }
+        ],
+        "hops": [
+          {
+            "hops": 1,
+            "rows": 19,
+            "duration_mae": 25.449960603168723,
+            "interval_coverage": 0.631578947368421
+          },
+          {
+            "hops": 2,
+            "rows": 614,
+            "duration_mae": 22.165003735681722,
+            "interval_coverage": 0.7915309446254072
+          },
+          {
+            "hops": 3,
+            "rows": 1767,
+            "duration_mae": 20.937339572598216,
+            "interval_coverage": 0.8041878890775326
+          }
+        ]
+      },
+      "bundled_sample_matches": true
+    },
+    {
+      "seed": 7,
+      "dataset_sha256": "28695c07fcabab7feaf4203e43ed396bb16f46bc4e70f1f104b169cca5b12eb3",
+      "nulls": 0,
+      "duplicate_ids": 0,
+      "metrics": {
+        "data_origin": "synthetic",
+        "train_rows": 9600,
+        "test_rows": 2400,
+        "train_end": "2025-05-25 07:45:00+00:00",
+        "test_start": "2025-05-25 08:20:00+00:00",
+        "duration": {
+          "mae": 20.67166326097599,
+          "rmse": 28.236377607757515,
+          "baseline_mae": 49.6846375,
+          "baseline_rmse": 63.032613914676475
+        },
+        "fee": {
+          "mae": 1.6055166672384886,
+          "rmse": 2.0792064262927465,
+          "baseline_mae": 5.6999208333333335,
+          "baseline_rmse": 7.2180878383174765
+        },
+        "delay": {
+          "f1": 0.9164105716041795,
+          "precision": 0.9063829787234042,
+          "recall": 0.9266625233064015,
+          "pr_auc": 0.974313087353454,
+          "brier": 0.08928561689792512,
+          "baseline_f1": 0.8026939386380644,
+          "baseline_pr_auc": 0.6704166666666667,
+          "baseline_brier": 0.22131363932291667,
+          "test_prevalence": 0.6704166666666667,
+          "threshold": 0.5,
+          "reliability": {
+            "mean_predicted": [
+              0.10437934866797861,
+              0.2342786818133283,
+              0.3898890180465275,
+              0.5663277184792314,
+              0.7257555995991205,
+              0.8189358482442181,
+              0.8838598877176557,
+              0.9280504595212565,
+              0.9537259996500709,
+              0.9767108076422812
+            ],
+            "observed_rate": [
+              0.016666666666666666,
+              0.14166666666666666,
+              0.26666666666666666,
+              0.5791666666666667,
+              0.8291666666666667,
+              0.9041666666666667,
+              0.9791666666666666,
+              0.9958333333333333,
+              0.9916666666666667,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "reliability_fit_window": {
+            "mean_predicted": [
+              0.1037813040599636,
+              0.24563982650929345,
+              0.41238211904384525,
+              0.5639420965022073,
+              0.7073394390493815,
+              0.801109550930634,
+              0.8755011566401123,
+              0.9240749555841158,
+              0.9508272830282741,
+              0.9744881384076477
+            ],
+            "observed_rate": [
+              0.025,
+              0.1375,
+              0.2625,
+              0.5958333333333333,
+              0.8208333333333333,
+              0.8958333333333334,
+              0.975,
+              0.9958333333333333,
+              0.9958333333333333,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "reliability_calibrated": {
+            "mean_predicted": [
+              0.026511227385629093,
+              0.129966474226232,
+              0.34499480108430886,
+              0.5944803798313564,
+              0.8082154004733221,
+              0.909303181709161,
+              0.9624946630312537,
+              0.9850727282058186,
+              0.9931181905454622,
+              0.9977072352648879
+            ],
+            "observed_rate": [
+              0.025,
+              0.1375,
+              0.2625,
+              0.5958333333333333,
+              0.8208333333333333,
+              0.8958333333333334,
+              0.975,
+              0.9958333333333333,
+              0.9958333333333333,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "calibration": {
+            "method_used_in_app": "platt",
+            "fit_rows": 8160,
+            "calibration_rows": 1440,
+            "calibration_window_start": "2025-05-03 11:45:00+00:00",
+            "scores": {
+              "raw_full_train": {
+                "brier": 0.08928561689792512,
+                "log_loss": 0.3025573588017018,
+                "ece": 0.07293473943406696,
+                "pr_auc": 0.974313087353454
+              },
+              "raw_fit_window": {
+                "brier": 0.09172885604251799,
+                "log_loss": 0.3095222091563439,
+                "ece": 0.08186872961373962,
+                "pr_auc": 0.9745596204322395
+              },
+              "platt": {
+                "brier": 0.08388962466224258,
+                "log_loss": 0.2727347215065575,
+                "ece": 0.014725413860076624,
+                "pr_auc": 0.9745596204322395
+              },
+              "isotonic": {
+                "brier": 0.08371233130547068,
+                "log_loss": 0.2797267227718421,
+                "ece": 0.011889033426975271,
+                "pr_auc": 0.9691613047367345
+              }
+            }
+          }
+        },
+        "intervals": {
+          "duration": {
+            "nominal": 0.8,
+            "cqr_coverage": 0.83125,
+            "qr_coverage_uncorrected": 0.7216666666666667,
+            "mean_width": 65.94092529545175,
+            "conformal_correction": 6.512119536194376
+          },
+          "fee": {
+            "nominal": 0.8,
+            "cqr_coverage": 0.7975,
+            "qr_coverage_uncorrected": 0.7408333333333333,
+            "mean_width": 5.173794201862317,
+            "conformal_correction": 0.31364628428926444
+          }
+        },
+        "ood": {
+          "method": "IsolationForest on numeric inputs, flag below training 1st percentile",
+          "test_flag_rate": 0.01125
+        }
+      },
+      "generator_aware_reference_mae": 18.609768923594643,
+      "generator_aware_reference_note": "Uses known simulator equation plus training residual median; explicitly not independent real-world validation.",
+      "concept_shift": {
+        "duration_mae": 42.02719252810752,
+        "fee_mae": 7.398787122025952,
+        "duration_interval_coverage": 0.4891666666666667,
+        "delay_average_precision": 0.9577454758248206,
+        "delay_brier": 0.11982628572745307
+      },
+      "subgroups": {
+        "source": [
+          {
+            "source": "AU",
+            "rows": 202,
+            "duration_mae": 18.76702260586587,
+            "interval_coverage": 0.8415841584158416
+          },
+          {
+            "source": "DE",
+            "rows": 213,
+            "duration_mae": 19.700290449606875,
+            "interval_coverage": 0.8450704225352113
+          },
+          {
+            "source": "GB",
+            "rows": 180,
+            "duration_mae": 18.728976928365853,
+            "interval_coverage": 0.8722222222222222
+          },
+          {
+            "source": "HK",
+            "rows": 198,
+            "duration_mae": 22.189474147684543,
+            "interval_coverage": 0.797979797979798
+          },
+          {
+            "source": "ID",
+            "rows": 197,
+            "duration_mae": 21.087606650159458,
+            "interval_coverage": 0.8477157360406091
+          },
+          {
+            "source": "IN",
+            "rows": 215,
+            "duration_mae": 21.207638623761,
+            "interval_coverage": 0.8
+          },
+          {
+            "source": "JP",
+            "rows": 197,
+            "duration_mae": 19.701988003429104,
+            "interval_coverage": 0.8020304568527918
+          },
+          {
+            "source": "MY",
+            "rows": 194,
+            "duration_mae": 23.34962648642122,
+            "interval_coverage": 0.845360824742268
+          },
+          {
+            "source": "PH",
+            "rows": 191,
+            "duration_mae": 19.43365827316505,
+            "interval_coverage": 0.8534031413612565
+          },
+          {
+            "source": "SG",
+            "rows": 182,
+            "duration_mae": 19.76995442371903,
+            "interval_coverage": 0.8296703296703297
+          },
+          {
+            "source": "TH",
+            "rows": 203,
+            "duration_mae": 22.61880481480723,
+            "interval_coverage": 0.8177339901477833
+          },
+          {
+            "source": "US",
+            "rows": 228,
+            "duration_mae": 21.19983273647051,
+            "interval_coverage": 0.8289473684210527
+          }
+        ],
+        "destination": [
+          {
+            "destination": "AU",
+            "rows": 199,
+            "duration_mae": 18.036634061277038,
+            "interval_coverage": 0.8693467336683417
+          },
+          {
+            "destination": "DE",
+            "rows": 188,
+            "duration_mae": 19.864841792113197,
+            "interval_coverage": 0.851063829787234
+          },
+          {
+            "destination": "GB",
+            "rows": 206,
+            "duration_mae": 24.117704928299226,
+            "interval_coverage": 0.7572815533980582
+          },
+          {
+            "destination": "HK",
+            "rows": 201,
+            "duration_mae": 20.144317474495715,
+            "interval_coverage": 0.8208955223880597
+          },
+          {
+            "destination": "ID",
+            "rows": 208,
+            "duration_mae": 20.294266493478503,
+            "interval_coverage": 0.8317307692307693
+          },
+          {
+            "destination": "IN",
+            "rows": 199,
+            "duration_mae": 20.24414641660696,
+            "interval_coverage": 0.8542713567839196
+          },
+          {
+            "destination": "JP",
+            "rows": 192,
+            "duration_mae": 20.99261551719053,
+            "interval_coverage": 0.84375
+          },
+          {
+            "destination": "MY",
+            "rows": 225,
+            "duration_mae": 22.0216671429277,
+            "interval_coverage": 0.8044444444444444
+          },
+          {
+            "destination": "PH",
+            "rows": 196,
+            "duration_mae": 18.914043480551854,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "destination": "SG",
+            "rows": 202,
+            "duration_mae": 21.442115317285694,
+            "interval_coverage": 0.7970297029702971
+          },
+          {
+            "destination": "TH",
+            "rows": 181,
+            "duration_mae": 20.118599975137435,
+            "interval_coverage": 0.850828729281768
+          },
+          {
+            "destination": "US",
+            "rows": 203,
+            "duration_mae": 21.456552206109887,
+            "interval_coverage": 0.8472906403940886
+          }
+        ],
+        "corridor": [
+          {
+            "corridor": "AU>DE",
+            "rows": 13,
+            "duration_mae": 14.975098250719661,
+            "interval_coverage": 0.9230769230769231
+          },
+          {
+            "corridor": "AU>GB",
+            "rows": 16,
+            "duration_mae": 14.211016910598351,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "AU>HK",
+            "rows": 16,
+            "duration_mae": 15.240355529556618,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "AU>ID",
+            "rows": 15,
+            "duration_mae": 20.986985688743598,
+            "interval_coverage": 0.7333333333333333
+          },
+          {
+            "corridor": "AU>IN",
+            "rows": 13,
+            "duration_mae": 20.718653847134263,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "AU>JP",
+            "rows": 24,
+            "duration_mae": 15.72527157332402,
+            "interval_coverage": 0.9583333333333334
+          },
+          {
+            "corridor": "AU>MY",
+            "rows": 23,
+            "duration_mae": 23.154104999241618,
+            "interval_coverage": 0.6956521739130435
+          },
+          {
+            "corridor": "AU>PH",
+            "rows": 24,
+            "duration_mae": 22.38932314867654,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "AU>SG",
+            "rows": 25,
+            "duration_mae": 23.274260274777088,
+            "interval_coverage": 0.72
+          },
+          {
+            "corridor": "AU>TH",
+            "rows": 16,
+            "duration_mae": 12.847761388133236,
+            "interval_coverage": 0.9375
+          },
+          {
+            "corridor": "AU>US",
+            "rows": 17,
+            "duration_mae": 18.01045102053187,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "DE>AU",
+            "rows": 22,
+            "duration_mae": 16.162752393764006,
+            "interval_coverage": 0.9090909090909091
+          },
+          {
+            "corridor": "DE>GB",
+            "rows": 23,
+            "duration_mae": 18.674457604527124,
+            "interval_coverage": 0.8260869565217391
+          },
+          {
+            "corridor": "DE>HK",
+            "rows": 13,
+            "duration_mae": 21.941040941176485,
+            "interval_coverage": 0.8461538461538461
+          },
+          {
+            "corridor": "DE>ID",
+            "rows": 21,
+            "duration_mae": 16.979768360310004,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "DE>IN",
+            "rows": 18,
+            "duration_mae": 22.070232746056853,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "DE>JP",
+            "rows": 16,
+            "duration_mae": 21.13377228404987,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "DE>MY",
+            "rows": 19,
+            "duration_mae": 22.542935224436214,
+            "interval_coverage": 0.8421052631578947
+          },
+          {
+            "corridor": "DE>PH",
+            "rows": 21,
+            "duration_mae": 19.554976437141345,
+            "interval_coverage": 0.9047619047619048
+          },
+          {
+            "corridor": "DE>SG",
+            "rows": 15,
+            "duration_mae": 18.919720239302617,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "DE>TH",
+            "rows": 21,
+            "duration_mae": 22.177850691336687,
+            "interval_coverage": 0.7619047619047619
+          },
+          {
+            "corridor": "DE>US",
+            "rows": 24,
+            "duration_mae": 18.556442994660035,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "GB>AU",
+            "rows": 13,
+            "duration_mae": 22.375629351499416,
+            "interval_coverage": 0.7692307692307693
+          },
+          {
+            "corridor": "GB>DE",
+            "rows": 15,
+            "duration_mae": 11.352850531620396,
+            "interval_coverage": 0.9333333333333333
+          },
+          {
+            "corridor": "GB>HK",
+            "rows": 21,
+            "duration_mae": 16.299664332485104,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "GB>ID",
+            "rows": 17,
+            "duration_mae": 21.315398090135048,
+            "interval_coverage": 0.7058823529411765
+          },
+          {
+            "corridor": "GB>IN",
+            "rows": 22,
+            "duration_mae": 17.094870511116714,
+            "interval_coverage": 0.8636363636363636
+          },
+          {
+            "corridor": "GB>JP",
+            "rows": 15,
+            "duration_mae": 24.054010215093378,
+            "interval_coverage": 0.9333333333333333
+          },
+          {
+            "corridor": "GB>MY",
+            "rows": 18,
+            "duration_mae": 18.631252978695144,
+            "interval_coverage": 0.9444444444444444
+          },
+          {
+            "corridor": "GB>PH",
+            "rows": 17,
+            "duration_mae": 17.51683233509443,
+            "interval_coverage": 0.8823529411764706
+          },
+          {
+            "corridor": "GB>SG",
+            "rows": 12,
+            "duration_mae": 19.60995107238944,
+            "interval_coverage": 0.9166666666666666
+          },
+          {
+            "corridor": "GB>TH",
+            "rows": 10,
+            "duration_mae": 20.032914036643522,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "GB>US",
+            "rows": 20,
+            "duration_mae": 19.98453140141889,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "HK>AU",
+            "rows": 20,
+            "duration_mae": 18.994173630813584,
+            "interval_coverage": 0.85
+          },
+          {
+            "corridor": "HK>DE",
+            "rows": 24,
+            "duration_mae": 24.329631639663006,
+            "interval_coverage": 0.7916666666666666
+          },
+          {
+            "corridor": "HK>GB",
+            "rows": 20,
+            "duration_mae": 29.492287730904774,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "HK>ID",
+            "rows": 22,
+            "duration_mae": 16.654857475337028,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "HK>IN",
+            "rows": 17,
+            "duration_mae": 18.168463771303884,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "HK>JP",
+            "rows": 20,
+            "duration_mae": 18.004970931536775,
+            "interval_coverage": 0.85
+          },
+          {
+            "corridor": "HK>MY",
+            "rows": 17,
+            "duration_mae": 22.454327029437398,
+            "interval_coverage": 0.7058823529411765
+          },
+          {
+            "corridor": "HK>PH",
+            "rows": 14,
+            "duration_mae": 22.922170632612538,
+            "interval_coverage": 0.7857142857142857
+          },
+          {
+            "corridor": "HK>SG",
+            "rows": 17,
+            "duration_mae": 21.666416535926,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "HK>TH",
+            "rows": 11,
+            "duration_mae": 29.46768148489917,
+            "interval_coverage": 0.6363636363636364
+          },
+          {
+            "corridor": "HK>US",
+            "rows": 16,
+            "duration_mae": 25.587362603331194,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "ID>AU",
+            "rows": 14,
+            "duration_mae": 19.477303541489153,
+            "interval_coverage": 0.9285714285714286
+          },
+          {
+            "corridor": "ID>DE",
+            "rows": 16,
+            "duration_mae": 24.24708762342253,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "ID>GB",
+            "rows": 21,
+            "duration_mae": 21.66564003057287,
+            "interval_coverage": 0.7619047619047619
+          },
+          {
+            "corridor": "ID>HK",
+            "rows": 23,
+            "duration_mae": 15.99223758787897,
+            "interval_coverage": 0.8695652173913043
+          },
+          {
+            "corridor": "ID>IN",
+            "rows": 15,
+            "duration_mae": 24.836342748030233,
+            "interval_coverage": 0.8666666666666667
+          },
+          {
+            "corridor": "ID>JP",
+            "rows": 18,
+            "duration_mae": 19.446040498180455,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "ID>MY",
+            "rows": 24,
+            "duration_mae": 22.963398638805234,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "ID>PH",
+            "rows": 18,
+            "duration_mae": 18.51456714859377,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "ID>SG",
+            "rows": 19,
+            "duration_mae": 22.971318054726765,
+            "interval_coverage": 0.8947368421052632
+          },
+          {
+            "corridor": "ID>TH",
+            "rows": 17,
+            "duration_mae": 18.453152305649493,
+            "interval_coverage": 0.9411764705882353
+          },
+          {
+            "corridor": "ID>US",
+            "rows": 12,
+            "duration_mae": 26.142222911082772,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "IN>AU",
+            "rows": 18,
+            "duration_mae": 16.31151579811203,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "IN>DE",
+            "rows": 25,
+            "duration_mae": 23.309177076173636,
+            "interval_coverage": 0.84
+          },
+          {
+            "corridor": "IN>GB",
+            "rows": 21,
+            "duration_mae": 25.314620121874754,
+            "interval_coverage": 0.7619047619047619
+          },
+          {
+            "corridor": "IN>HK",
+            "rows": 23,
+            "duration_mae": 22.085884399029986,
+            "interval_coverage": 0.8260869565217391
+          },
+          {
+            "corridor": "IN>ID",
+            "rows": 17,
+            "duration_mae": 24.88253209832163,
+            "interval_coverage": 0.6470588235294118
+          },
+          {
+            "corridor": "IN>JP",
+            "rows": 26,
+            "duration_mae": 19.130501140638994,
+            "interval_coverage": 0.8076923076923077
+          },
+          {
+            "corridor": "IN>MY",
+            "rows": 23,
+            "duration_mae": 20.09057673908898,
+            "interval_coverage": 0.782608695652174
+          },
+          {
+            "corridor": "IN>PH",
+            "rows": 15,
+            "duration_mae": 23.113266982229337,
+            "interval_coverage": 0.7333333333333333
+          },
+          {
+            "corridor": "IN>SG",
+            "rows": 13,
+            "duration_mae": 20.476333592929922,
+            "interval_coverage": 0.7692307692307693
+          },
+          {
+            "corridor": "IN>TH",
+            "rows": 15,
+            "duration_mae": 25.8061825300789,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "IN>US",
+            "rows": 19,
+            "duration_mae": 13.75051628322933,
+            "interval_coverage": 0.9473684210526315
+          },
+          {
+            "corridor": "JP>AU",
+            "rows": 11,
+            "duration_mae": 22.241747811571148,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "JP>DE",
+            "rows": 11,
+            "duration_mae": 25.5792229734309,
+            "interval_coverage": 0.7272727272727273
+          },
+          {
+            "corridor": "JP>GB",
+            "rows": 16,
+            "duration_mae": 12.720815299299383,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "JP>HK",
+            "rows": 17,
+            "duration_mae": 23.510583186442737,
+            "interval_coverage": 0.6470588235294118
+          },
+          {
+            "corridor": "JP>ID",
+            "rows": 21,
+            "duration_mae": 22.25391983569072,
+            "interval_coverage": 0.7142857142857143
+          },
+          {
+            "corridor": "JP>IN",
+            "rows": 21,
+            "duration_mae": 15.095225663553498,
+            "interval_coverage": 0.9523809523809523
+          },
+          {
+            "corridor": "JP>MY",
+            "rows": 17,
+            "duration_mae": 21.862120435524037,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "JP>PH",
+            "rows": 20,
+            "duration_mae": 14.938717716787849,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "JP>SG",
+            "rows": 19,
+            "duration_mae": 21.57934725463488,
+            "interval_coverage": 0.6842105263157895
+          },
+          {
+            "corridor": "JP>TH",
+            "rows": 21,
+            "duration_mae": 16.014967591566837,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "JP>US",
+            "rows": 23,
+            "duration_mae": 23.954940199888423,
+            "interval_coverage": 0.8260869565217391
+          },
+          {
+            "corridor": "MY>AU",
+            "rows": 19,
+            "duration_mae": 15.787773834097619,
+            "interval_coverage": 0.8421052631578947
+          },
+          {
+            "corridor": "MY>DE",
+            "rows": 23,
+            "duration_mae": 11.914613963997782,
+            "interval_coverage": 0.9565217391304348
+          },
+          {
+            "corridor": "MY>GB",
+            "rows": 17,
+            "duration_mae": 44.933412731463996,
+            "interval_coverage": 0.5882352941176471
+          },
+          {
+            "corridor": "MY>HK",
+            "rows": 17,
+            "duration_mae": 34.63652133060151,
+            "interval_coverage": 0.7058823529411765
+          },
+          {
+            "corridor": "MY>ID",
+            "rows": 23,
+            "duration_mae": 26.76572479978293,
+            "interval_coverage": 0.9565217391304348
+          },
+          {
+            "corridor": "MY>IN",
+            "rows": 9,
+            "duration_mae": 22.84878911459989,
+            "interval_coverage": 0.8888888888888888
+          },
+          {
+            "corridor": "MY>JP",
+            "rows": 11,
+            "duration_mae": 27.08416756061994,
+            "interval_coverage": 0.7272727272727273
+          },
+          {
+            "corridor": "MY>PH",
+            "rows": 15,
+            "duration_mae": 21.796916418135684,
+            "interval_coverage": 0.8666666666666667
+          },
+          {
+            "corridor": "MY>SG",
+            "rows": 29,
+            "duration_mae": 19.975137538466505,
+            "interval_coverage": 0.7931034482758621
+          },
+          {
+            "corridor": "MY>TH",
+            "rows": 14,
+            "duration_mae": 24.8732930185792,
+            "interval_coverage": 0.9285714285714286
+          },
+          {
+            "corridor": "MY>US",
+            "rows": 17,
+            "duration_mae": 13.499963679405923,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "PH>AU",
+            "rows": 24,
+            "duration_mae": 12.712732804296465,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "PH>DE",
+            "rows": 22,
+            "duration_mae": 16.54437096506912,
+            "interval_coverage": 0.8636363636363636
+          },
+          {
+            "corridor": "PH>GB",
+            "rows": 12,
+            "duration_mae": 26.386518940842205,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "PH>HK",
+            "rows": 17,
+            "duration_mae": 15.748502681158598,
+            "interval_coverage": 0.8823529411764706
+          },
+          {
+            "corridor": "PH>ID",
+            "rows": 14,
+            "duration_mae": 16.74983534872079,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "PH>IN",
+            "rows": 18,
+            "duration_mae": 27.5939509817441,
+            "interval_coverage": 0.7222222222222222
+          },
+          {
+            "corridor": "PH>JP",
+            "rows": 12,
+            "duration_mae": 16.106620691797318,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "PH>MY",
+            "rows": 16,
+            "duration_mae": 19.301580594170265,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "PH>SG",
+            "rows": 18,
+            "duration_mae": 15.333086243167221,
+            "interval_coverage": 0.9444444444444444
+          },
+          {
+            "corridor": "PH>TH",
+            "rows": 15,
+            "duration_mae": 26.00863172463462,
+            "interval_coverage": 0.7333333333333333
+          },
+          {
+            "corridor": "PH>US",
+            "rows": 23,
+            "duration_mae": 24.302853485294776,
+            "interval_coverage": 0.9130434782608695
+          },
+          {
+            "corridor": "SG>AU",
+            "rows": 12,
+            "duration_mae": 18.020993025322255,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "SG>DE",
+            "rows": 14,
+            "duration_mae": 19.50221001260951,
+            "interval_coverage": 0.7857142857142857
+          },
+          {
+            "corridor": "SG>GB",
+            "rows": 19,
+            "duration_mae": 18.61032381558612,
+            "interval_coverage": 0.9473684210526315
+          },
+          {
+            "corridor": "SG>HK",
+            "rows": 17,
+            "duration_mae": 15.520786266753232,
+            "interval_coverage": 0.8823529411764706
+          },
+          {
+            "corridor": "SG>ID",
+            "rows": 13,
+            "duration_mae": 18.382644280973757,
+            "interval_coverage": 0.8461538461538461
+          },
+          {
+            "corridor": "SG>IN",
+            "rows": 18,
+            "duration_mae": 21.695481503216996,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "SG>JP",
+            "rows": 11,
+            "duration_mae": 22.23559466666994,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "SG>MY",
+            "rows": 27,
+            "duration_mae": 19.1031865677693,
+            "interval_coverage": 0.8888888888888888
+          },
+          {
+            "corridor": "SG>PH",
+            "rows": 16,
+            "duration_mae": 17.56185690569931,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "SG>TH",
+            "rows": 16,
+            "duration_mae": 18.44537339434945,
+            "interval_coverage": 0.9375
+          },
+          {
+            "corridor": "SG>US",
+            "rows": 19,
+            "duration_mae": 27.653317022686164,
+            "interval_coverage": 0.6842105263157895
+          },
+          {
+            "corridor": "TH>AU",
+            "rows": 16,
+            "duration_mae": 24.95176749609064,
+            "interval_coverage": 0.9375
+          },
+          {
+            "corridor": "TH>DE",
+            "rows": 10,
+            "duration_mae": 19.36849536699346,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "TH>GB",
+            "rows": 21,
+            "duration_mae": 32.22547046352445,
+            "interval_coverage": 0.5714285714285714
+          },
+          {
+            "corridor": "TH>HK",
+            "rows": 22,
+            "duration_mae": 22.167139760755397,
+            "interval_coverage": 0.6818181818181818
+          },
+          {
+            "corridor": "TH>ID",
+            "rows": 20,
+            "duration_mae": 14.025353101943395,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "TH>IN",
+            "rows": 19,
+            "duration_mae": 23.016048499707637,
+            "interval_coverage": 0.7894736842105263
+          },
+          {
+            "corridor": "TH>JP",
+            "rows": 24,
+            "duration_mae": 22.315748112835063,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "TH>MY",
+            "rows": 20,
+            "duration_mae": 22.93951929639187,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "TH>PH",
+            "rows": 22,
+            "duration_mae": 13.148133864320279,
+            "interval_coverage": 0.9545454545454546
+          },
+          {
+            "corridor": "TH>SG",
+            "rows": 16,
+            "duration_mae": 29.850106016273003,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "TH>US",
+            "rows": 13,
+            "duration_mae": 27.32701722178809,
+            "interval_coverage": 0.7692307692307693
+          },
+          {
+            "corridor": "US>AU",
+            "rows": 30,
+            "duration_mae": 17.714690835970785,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "US>DE",
+            "rows": 15,
+            "duration_mae": 28.59517363299523,
+            "interval_coverage": 0.7333333333333333
+          },
+          {
+            "corridor": "US>GB",
+            "rows": 20,
+            "duration_mae": 21.027844059625636,
+            "interval_coverage": 0.7
+          },
+          {
+            "corridor": "US>HK",
+            "rows": 15,
+            "duration_mae": 19.6055380895649,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "US>ID",
+            "rows": 25,
+            "duration_mae": 22.445308502662247,
+            "interval_coverage": 0.92
+          },
+          {
+            "corridor": "US>IN",
+            "rows": 29,
+            "duration_mae": 15.769955989519358,
+            "interval_coverage": 0.9310344827586207
+          },
+          {
+            "corridor": "US>JP",
+            "rows": 15,
+            "duration_mae": 31.68861246701407,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "US>MY",
+            "rows": 21,
+            "duration_mae": 28.984105585539336,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "US>PH",
+            "rows": 14,
+            "duration_mae": 18.89426809747302,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "US>SG",
+            "rows": 19,
+            "duration_mae": 21.919751306024267,
+            "interval_coverage": 0.7894736842105263
+          },
+          {
+            "corridor": "US>TH",
+            "rows": 25,
+            "duration_mae": 15.004068522479992,
+            "interval_coverage": 0.92
+          }
+        ],
+        "amount_band": [
+          {
+            "amount_band": "(0.0, 1000.0]",
+            "rows": 400,
+            "duration_mae": 19.807170136087617,
+            "interval_coverage": 0.8275
+          },
+          {
+            "amount_band": "(1000.0, 10000.0]",
+            "rows": 1458,
+            "duration_mae": 20.452582721528174,
+            "interval_coverage": 0.8326474622770919
+          },
+          {
+            "amount_band": "(10000.0, 50000.0]",
+            "rows": 493,
+            "duration_mae": 21.803260049658594,
+            "interval_coverage": 0.8336713995943205
+          },
+          {
+            "amount_band": "(50000.0, inf]",
+            "rows": 49,
+            "duration_mae": 22.862264478317606,
+            "interval_coverage": 0.7959183673469388
+          }
+        ],
+        "hops": [
+          {
+            "hops": 1,
+            "rows": 34,
+            "duration_mae": 18.699122084033316,
+            "interval_coverage": 0.7941176470588235
+          },
+          {
+            "hops": 2,
+            "rows": 613,
+            "duration_mae": 20.600414085436633,
+            "interval_coverage": 0.8238172920065253
+          },
+          {
+            "hops": 3,
+            "rows": 1753,
+            "duration_mae": 20.734836190024293,
+            "interval_coverage": 0.8345693097547062
+          }
+        ]
+      }
+    },
+    {
+      "seed": 2026,
+      "dataset_sha256": "a9c3032192a1329f2e75f5db29bbcb75dd98dabd9337ec58a13bef8f6347dda7",
+      "nulls": 0,
+      "duplicate_ids": 0,
+      "metrics": {
+        "data_origin": "synthetic",
+        "train_rows": 9599,
+        "test_rows": 2401,
+        "train_end": "2025-05-25 10:22:00+00:00",
+        "test_start": "2025-05-25 10:38:00+00:00",
+        "duration": {
+          "mae": 21.897116442456,
+          "rmse": 29.903545202162224,
+          "baseline_mae": 50.79197001249479,
+          "baseline_rmse": 63.41308090071887
+        },
+        "fee": {
+          "mae": 1.6799448053439339,
+          "rmse": 2.173645303190904,
+          "baseline_mae": 5.681478550603915,
+          "baseline_rmse": 7.275945852371857
+        },
+        "delay": {
+          "f1": 0.9000916590284143,
+          "precision": 0.8685141509433962,
+          "recall": 0.9340519974635384,
+          "pr_auc": 0.9686003381343502,
+          "brier": 0.09774554072424192,
+          "baseline_f1": 0.7928607340372046,
+          "baseline_pr_auc": 0.6568096626405664,
+          "baseline_brier": 0.22553564577553523,
+          "test_prevalence": 0.6568096626405664,
+          "threshold": 0.5,
+          "reliability": {
+            "mean_predicted": [
+              0.102130658491023,
+              0.2598959293869008,
+              0.4314702483493015,
+              0.5906630689108386,
+              0.7266751863272275,
+              0.8122931900552344,
+              0.8809202254955885,
+              0.9240642954499326,
+              0.9520964173332549,
+              0.9752221785477246
+            ],
+            "observed_rate": [
+              0.016597510373443983,
+              0.12083333333333333,
+              0.325,
+              0.5,
+              0.7916666666666666,
+              0.875,
+              0.9666666666666667,
+              0.9833333333333333,
+              0.9916666666666667,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "reliability_fit_window": {
+            "mean_predicted": [
+              0.10716149695339364,
+              0.26209619874786527,
+              0.420967984695383,
+              0.5868280816780703,
+              0.725812526816603,
+              0.8131198427342464,
+              0.8818525544877885,
+              0.9295599739841502,
+              0.9529487591054041,
+              0.9756721137373547
+            ],
+            "observed_rate": [
+              0.016597510373443983,
+              0.125,
+              0.30416666666666664,
+              0.5333333333333333,
+              0.7541666666666667,
+              0.8958333333333334,
+              0.9625,
+              0.9791666666666666,
+              1.0,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "reliability_calibrated": {
+            "mean_predicted": [
+              0.030376193212487843,
+              0.1371257772890027,
+              0.3245310728548201,
+              0.5758191218851932,
+              0.7822407355751395,
+              0.8866597783363136,
+              0.9478332711059173,
+              0.97810450398832,
+              0.9887569303210189,
+              0.9959240221922466
+            ],
+            "observed_rate": [
+              0.016597510373443983,
+              0.125,
+              0.30416666666666664,
+              0.5333333333333333,
+              0.7541666666666667,
+              0.8958333333333334,
+              0.9625,
+              0.9791666666666666,
+              1.0,
+              1.0
+            ],
+            "strategy": "quantile",
+            "bins": 10
+          },
+          "calibration": {
+            "method_used_in_app": "platt",
+            "fit_rows": 8159,
+            "calibration_rows": 1440,
+            "calibration_window_start": "2025-05-03 23:38:00+00:00",
+            "scores": {
+              "raw_full_train": {
+                "brier": 0.09774554072424192,
+                "log_loss": 0.32216783013804273,
+                "ece": 0.07532515070362104,
+                "pr_auc": 0.9686003381343502
+              },
+              "raw_fit_window": {
+                "brier": 0.0975327749938061,
+                "log_loss": 0.32152426262872486,
+                "ece": 0.07135095163718436,
+                "pr_auc": 0.9690717356993119
+              },
+              "platt": {
+                "brier": 0.0913659198555375,
+                "log_loss": 0.29193002885208447,
+                "ece": 0.01583669621823216,
+                "pr_auc": 0.9690717356993119
+              },
+              "isotonic": {
+                "brier": 0.09248843096769425,
+                "log_loss": 0.29612204333255737,
+                "ece": 0.022054996911729977,
+                "pr_auc": 0.9644750106376004
+              }
+            }
+          }
+        },
+        "intervals": {
+          "duration": {
+            "nominal": 0.8,
+            "cqr_coverage": 0.7938359017076219,
+            "qr_coverage_uncorrected": 0.700124947938359,
+            "mean_width": 63.68729054823193,
+            "conformal_correction": 5.4570918490964715
+          },
+          "fee": {
+            "nominal": 0.8,
+            "cqr_coverage": 0.802582257392753,
+            "qr_coverage_uncorrected": 0.7221990837151187,
+            "mean_width": 5.5078514430645855,
+            "conformal_correction": 0.47074104686707763
+          }
+        },
+        "ood": {
+          "method": "IsolationForest on numeric inputs, flag below training 1st percentile",
+          "test_flag_rate": 0.009162848812994586
+        }
+      },
+      "generator_aware_reference_mae": 20.125987471761473,
+      "generator_aware_reference_note": "Uses known simulator equation plus training residual median; explicitly not independent real-world validation.",
+      "concept_shift": {
+        "duration_mae": 41.94904910397342,
+        "fee_mae": 7.372854783681639,
+        "duration_interval_coverage": 0.4702207413577676,
+        "delay_average_precision": 0.9508010753135058,
+        "delay_brier": 0.1315658807201785
+      },
+      "subgroups": {
+        "source": [
+          {
+            "source": "AU",
+            "rows": 195,
+            "duration_mae": 21.15523953419511,
+            "interval_coverage": 0.7846153846153846
+          },
+          {
+            "source": "DE",
+            "rows": 196,
+            "duration_mae": 22.930852838043837,
+            "interval_coverage": 0.7755102040816326
+          },
+          {
+            "source": "GB",
+            "rows": 208,
+            "duration_mae": 22.352936999487362,
+            "interval_coverage": 0.7836538461538461
+          },
+          {
+            "source": "HK",
+            "rows": 208,
+            "duration_mae": 21.481088114786868,
+            "interval_coverage": 0.8076923076923077
+          },
+          {
+            "source": "ID",
+            "rows": 183,
+            "duration_mae": 20.415861678201267,
+            "interval_coverage": 0.7923497267759563
+          },
+          {
+            "source": "IN",
+            "rows": 204,
+            "duration_mae": 19.731266650003764,
+            "interval_coverage": 0.8431372549019608
+          },
+          {
+            "source": "JP",
+            "rows": 208,
+            "duration_mae": 23.23008986062962,
+            "interval_coverage": 0.7836538461538461
+          },
+          {
+            "source": "MY",
+            "rows": 200,
+            "duration_mae": 20.69970119462387,
+            "interval_coverage": 0.825
+          },
+          {
+            "source": "PH",
+            "rows": 189,
+            "duration_mae": 24.482961398265804,
+            "interval_coverage": 0.746031746031746
+          },
+          {
+            "source": "SG",
+            "rows": 196,
+            "duration_mae": 22.76765142708674,
+            "interval_coverage": 0.7857142857142857
+          },
+          {
+            "source": "TH",
+            "rows": 229,
+            "duration_mae": 21.076410423315583,
+            "interval_coverage": 0.8034934497816594
+          },
+          {
+            "source": "US",
+            "rows": 185,
+            "duration_mae": 22.640341105812634,
+            "interval_coverage": 0.7891891891891892
+          }
+        ],
+        "destination": [
+          {
+            "destination": "AU",
+            "rows": 207,
+            "duration_mae": 22.09470127655501,
+            "interval_coverage": 0.7922705314009661
+          },
+          {
+            "destination": "DE",
+            "rows": 203,
+            "duration_mae": 22.849240827000035,
+            "interval_coverage": 0.8078817733990148
+          },
+          {
+            "destination": "GB",
+            "rows": 208,
+            "duration_mae": 21.109200054019844,
+            "interval_coverage": 0.8317307692307693
+          },
+          {
+            "destination": "HK",
+            "rows": 209,
+            "duration_mae": 21.498848737587444,
+            "interval_coverage": 0.8086124401913876
+          },
+          {
+            "destination": "ID",
+            "rows": 190,
+            "duration_mae": 20.76172463302227,
+            "interval_coverage": 0.7684210526315789
+          },
+          {
+            "destination": "IN",
+            "rows": 188,
+            "duration_mae": 22.491565787140793,
+            "interval_coverage": 0.75
+          },
+          {
+            "destination": "JP",
+            "rows": 198,
+            "duration_mae": 20.097009821540674,
+            "interval_coverage": 0.7929292929292929
+          },
+          {
+            "destination": "MY",
+            "rows": 205,
+            "duration_mae": 21.70069939064374,
+            "interval_coverage": 0.775609756097561
+          },
+          {
+            "destination": "PH",
+            "rows": 194,
+            "duration_mae": 23.186230573055074,
+            "interval_coverage": 0.7422680412371134
+          },
+          {
+            "destination": "SG",
+            "rows": 187,
+            "duration_mae": 19.460044712195717,
+            "interval_coverage": 0.8609625668449198
+          },
+          {
+            "destination": "TH",
+            "rows": 189,
+            "duration_mae": 25.01719781128491,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "destination": "US",
+            "rows": 223,
+            "duration_mae": 22.47804341761079,
+            "interval_coverage": 0.7847533632286996
+          }
+        ],
+        "corridor": [
+          {
+            "corridor": "AU>DE",
+            "rows": 25,
+            "duration_mae": 20.85761424545145,
+            "interval_coverage": 0.84
+          },
+          {
+            "corridor": "AU>GB",
+            "rows": 12,
+            "duration_mae": 32.14235678319053,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "AU>HK",
+            "rows": 14,
+            "duration_mae": 19.703658265127547,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "AU>ID",
+            "rows": 19,
+            "duration_mae": 27.512907955574377,
+            "interval_coverage": 0.5789473684210527
+          },
+          {
+            "corridor": "AU>IN",
+            "rows": 21,
+            "duration_mae": 21.18505646501589,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "AU>JP",
+            "rows": 15,
+            "duration_mae": 22.006055160407545,
+            "interval_coverage": 0.7333333333333333
+          },
+          {
+            "corridor": "AU>MY",
+            "rows": 21,
+            "duration_mae": 16.067249170125006,
+            "interval_coverage": 0.9047619047619048
+          },
+          {
+            "corridor": "AU>PH",
+            "rows": 18,
+            "duration_mae": 21.155424785660372,
+            "interval_coverage": 0.7222222222222222
+          },
+          {
+            "corridor": "AU>SG",
+            "rows": 19,
+            "duration_mae": 12.512772757802944,
+            "interval_coverage": 0.8947368421052632
+          },
+          {
+            "corridor": "AU>TH",
+            "rows": 16,
+            "duration_mae": 24.866049096746387,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "AU>US",
+            "rows": 15,
+            "duration_mae": 19.38268299557461,
+            "interval_coverage": 0.7333333333333333
+          },
+          {
+            "corridor": "DE>AU",
+            "rows": 10,
+            "duration_mae": 25.445627992714645,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "DE>GB",
+            "rows": 23,
+            "duration_mae": 19.377017611091343,
+            "interval_coverage": 0.9130434782608695
+          },
+          {
+            "corridor": "DE>HK",
+            "rows": 26,
+            "duration_mae": 24.918294076903614,
+            "interval_coverage": 0.8076923076923077
+          },
+          {
+            "corridor": "DE>ID",
+            "rows": 12,
+            "duration_mae": 25.85588003316813,
+            "interval_coverage": 0.5833333333333334
+          },
+          {
+            "corridor": "DE>IN",
+            "rows": 22,
+            "duration_mae": 21.44392847819789,
+            "interval_coverage": 0.7727272727272727
+          },
+          {
+            "corridor": "DE>JP",
+            "rows": 23,
+            "duration_mae": 17.708928725637982,
+            "interval_coverage": 0.9130434782608695
+          },
+          {
+            "corridor": "DE>MY",
+            "rows": 20,
+            "duration_mae": 22.962655410383135,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "DE>PH",
+            "rows": 11,
+            "duration_mae": 31.428597906855533,
+            "interval_coverage": 0.5454545454545454
+          },
+          {
+            "corridor": "DE>SG",
+            "rows": 9,
+            "duration_mae": 25.689650923932522,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "DE>TH",
+            "rows": 24,
+            "duration_mae": 25.483208054327317,
+            "interval_coverage": 0.7083333333333334
+          },
+          {
+            "corridor": "DE>US",
+            "rows": 16,
+            "duration_mae": 19.333121304030293,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "GB>AU",
+            "rows": 17,
+            "duration_mae": 23.21648749149334,
+            "interval_coverage": 0.7058823529411765
+          },
+          {
+            "corridor": "GB>DE",
+            "rows": 11,
+            "duration_mae": 31.301407843230606,
+            "interval_coverage": 0.7272727272727273
+          },
+          {
+            "corridor": "GB>HK",
+            "rows": 17,
+            "duration_mae": 24.02223594783662,
+            "interval_coverage": 0.7058823529411765
+          },
+          {
+            "corridor": "GB>ID",
+            "rows": 17,
+            "duration_mae": 18.1786495682139,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "GB>IN",
+            "rows": 15,
+            "duration_mae": 22.307693084063086,
+            "interval_coverage": 0.7333333333333333
+          },
+          {
+            "corridor": "GB>JP",
+            "rows": 17,
+            "duration_mae": 24.443846060675842,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "GB>MY",
+            "rows": 19,
+            "duration_mae": 26.998928563656197,
+            "interval_coverage": 0.6842105263157895
+          },
+          {
+            "corridor": "GB>PH",
+            "rows": 26,
+            "duration_mae": 19.149566946368925,
+            "interval_coverage": 0.8076923076923077
+          },
+          {
+            "corridor": "GB>SG",
+            "rows": 20,
+            "duration_mae": 17.408123540634016,
+            "interval_coverage": 0.95
+          },
+          {
+            "corridor": "GB>TH",
+            "rows": 25,
+            "duration_mae": 26.236851611580015,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "GB>US",
+            "rows": 24,
+            "duration_mae": 17.828631032496386,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "HK>AU",
+            "rows": 22,
+            "duration_mae": 20.527553378347548,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "HK>DE",
+            "rows": 18,
+            "duration_mae": 10.54625922263852,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "HK>GB",
+            "rows": 18,
+            "duration_mae": 22.1971121587592,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "HK>ID",
+            "rows": 16,
+            "duration_mae": 20.37623633325353,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "HK>IN",
+            "rows": 20,
+            "duration_mae": 24.638265827488794,
+            "interval_coverage": 0.7
+          },
+          {
+            "corridor": "HK>JP",
+            "rows": 12,
+            "duration_mae": 22.715686572298864,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "HK>MY",
+            "rows": 21,
+            "duration_mae": 18.2746677577909,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "HK>PH",
+            "rows": 18,
+            "duration_mae": 16.764181179066327,
+            "interval_coverage": 0.8888888888888888
+          },
+          {
+            "corridor": "HK>SG",
+            "rows": 24,
+            "duration_mae": 21.80509474090901,
+            "interval_coverage": 0.7916666666666666
+          },
+          {
+            "corridor": "HK>TH",
+            "rows": 15,
+            "duration_mae": 25.205235694079022,
+            "interval_coverage": 0.8666666666666667
+          },
+          {
+            "corridor": "HK>US",
+            "rows": 24,
+            "duration_mae": 31.19925160865166,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "ID>AU",
+            "rows": 15,
+            "duration_mae": 15.48517598096722,
+            "interval_coverage": 0.9333333333333333
+          },
+          {
+            "corridor": "ID>DE",
+            "rows": 18,
+            "duration_mae": 21.553349110980506,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "ID>GB",
+            "rows": 19,
+            "duration_mae": 21.454962252928937,
+            "interval_coverage": 0.7894736842105263
+          },
+          {
+            "corridor": "ID>HK",
+            "rows": 13,
+            "duration_mae": 19.26719670100472,
+            "interval_coverage": 0.7692307692307693
+          },
+          {
+            "corridor": "ID>IN",
+            "rows": 14,
+            "duration_mae": 24.584412030903447,
+            "interval_coverage": 0.7142857142857143
+          },
+          {
+            "corridor": "ID>JP",
+            "rows": 13,
+            "duration_mae": 26.788707182682053,
+            "interval_coverage": 0.6923076923076923
+          },
+          {
+            "corridor": "ID>MY",
+            "rows": 18,
+            "duration_mae": 12.568158096798324,
+            "interval_coverage": 0.8888888888888888
+          },
+          {
+            "corridor": "ID>PH",
+            "rows": 21,
+            "duration_mae": 23.964578741224177,
+            "interval_coverage": 0.6190476190476191
+          },
+          {
+            "corridor": "ID>SG",
+            "rows": 21,
+            "duration_mae": 15.051740902684546,
+            "interval_coverage": 0.9047619047619048
+          },
+          {
+            "corridor": "ID>TH",
+            "rows": 8,
+            "duration_mae": 25.63377587210267,
+            "interval_coverage": 0.625
+          },
+          {
+            "corridor": "ID>US",
+            "rows": 23,
+            "duration_mae": 22.377052018746692,
+            "interval_coverage": 0.8695652173913043
+          },
+          {
+            "corridor": "IN>AU",
+            "rows": 21,
+            "duration_mae": 21.190260568012757,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "IN>DE",
+            "rows": 20,
+            "duration_mae": 17.832780770840422,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "IN>GB",
+            "rows": 17,
+            "duration_mae": 23.78491456496205,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "IN>HK",
+            "rows": 16,
+            "duration_mae": 20.85544624442659,
+            "interval_coverage": 0.75
+          },
+          {
+            "corridor": "IN>ID",
+            "rows": 17,
+            "duration_mae": 12.63787646180539,
+            "interval_coverage": 1.0
+          },
+          {
+            "corridor": "IN>JP",
+            "rows": 25,
+            "duration_mae": 15.994422865496826,
+            "interval_coverage": 0.88
+          },
+          {
+            "corridor": "IN>MY",
+            "rows": 15,
+            "duration_mae": 26.572085962084675,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "IN>PH",
+            "rows": 17,
+            "duration_mae": 22.0737225832445,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "IN>SG",
+            "rows": 17,
+            "duration_mae": 17.72539794899428,
+            "interval_coverage": 0.9411764705882353
+          },
+          {
+            "corridor": "IN>TH",
+            "rows": 20,
+            "duration_mae": 19.57356090479338,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "IN>US",
+            "rows": 19,
+            "duration_mae": 21.271294404063262,
+            "interval_coverage": 0.6842105263157895
+          },
+          {
+            "corridor": "JP>AU",
+            "rows": 25,
+            "duration_mae": 23.955313724884455,
+            "interval_coverage": 0.76
+          },
+          {
+            "corridor": "JP>DE",
+            "rows": 16,
+            "duration_mae": 25.313682442570723,
+            "interval_coverage": 0.6875
+          },
+          {
+            "corridor": "JP>GB",
+            "rows": 19,
+            "duration_mae": 26.50793587631702,
+            "interval_coverage": 0.7368421052631579
+          },
+          {
+            "corridor": "JP>HK",
+            "rows": 22,
+            "duration_mae": 19.95692351591065,
+            "interval_coverage": 0.8636363636363636
+          },
+          {
+            "corridor": "JP>ID",
+            "rows": 14,
+            "duration_mae": 30.993422369002836,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "JP>IN",
+            "rows": 20,
+            "duration_mae": 17.022910936440752,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "JP>MY",
+            "rows": 21,
+            "duration_mae": 21.684172682247628,
+            "interval_coverage": 0.8095238095238095
+          },
+          {
+            "corridor": "JP>PH",
+            "rows": 20,
+            "duration_mae": 26.390573353376283,
+            "interval_coverage": 0.7
+          },
+          {
+            "corridor": "JP>SG",
+            "rows": 12,
+            "duration_mae": 21.369439282126574,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "JP>TH",
+            "rows": 16,
+            "duration_mae": 25.131807075389577,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "JP>US",
+            "rows": 23,
+            "duration_mae": 20.39853999679684,
+            "interval_coverage": 0.782608695652174
+          },
+          {
+            "corridor": "MY>AU",
+            "rows": 22,
+            "duration_mae": 17.422232878058967,
+            "interval_coverage": 0.8636363636363636
+          },
+          {
+            "corridor": "MY>DE",
+            "rows": 16,
+            "duration_mae": 17.164843957090284,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "MY>GB",
+            "rows": 20,
+            "duration_mae": 17.361643719810882,
+            "interval_coverage": 0.85
+          },
+          {
+            "corridor": "MY>HK",
+            "rows": 26,
+            "duration_mae": 21.714054015321775,
+            "interval_coverage": 0.8846153846153846
+          },
+          {
+            "corridor": "MY>ID",
+            "rows": 22,
+            "duration_mae": 14.659390067881263,
+            "interval_coverage": 0.7727272727272727
+          },
+          {
+            "corridor": "MY>IN",
+            "rows": 18,
+            "duration_mae": 22.05326245702467,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "MY>JP",
+            "rows": 18,
+            "duration_mae": 16.314966130260988,
+            "interval_coverage": 0.8888888888888888
+          },
+          {
+            "corridor": "MY>PH",
+            "rows": 10,
+            "duration_mae": 27.02727036354353,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "MY>SG",
+            "rows": 14,
+            "duration_mae": 21.988078808063616,
+            "interval_coverage": 0.8571428571428571
+          },
+          {
+            "corridor": "MY>TH",
+            "rows": 20,
+            "duration_mae": 31.565473224860693,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "MY>US",
+            "rows": 14,
+            "duration_mae": 24.833240427812814,
+            "interval_coverage": 0.7142857142857143
+          },
+          {
+            "corridor": "PH>AU",
+            "rows": 18,
+            "duration_mae": 16.96559187059997,
+            "interval_coverage": 0.7777777777777778
+          },
+          {
+            "corridor": "PH>DE",
+            "rows": 20,
+            "duration_mae": 30.87436490956788,
+            "interval_coverage": 0.65
+          },
+          {
+            "corridor": "PH>GB",
+            "rows": 23,
+            "duration_mae": 16.107042599545945,
+            "interval_coverage": 0.9130434782608695
+          },
+          {
+            "corridor": "PH>HK",
+            "rows": 26,
+            "duration_mae": 23.707582060067804,
+            "interval_coverage": 0.7307692307692307
+          },
+          {
+            "corridor": "PH>ID",
+            "rows": 10,
+            "duration_mae": 22.086711865893474,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "PH>IN",
+            "rows": 11,
+            "duration_mae": 29.372068004887577,
+            "interval_coverage": 0.7272727272727273
+          },
+          {
+            "corridor": "PH>JP",
+            "rows": 17,
+            "duration_mae": 19.286542587767176,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "PH>MY",
+            "rows": 21,
+            "duration_mae": 32.856687551786166,
+            "interval_coverage": 0.6190476190476191
+          },
+          {
+            "corridor": "PH>SG",
+            "rows": 13,
+            "duration_mae": 24.739164803919852,
+            "interval_coverage": 0.8461538461538461
+          },
+          {
+            "corridor": "PH>TH",
+            "rows": 10,
+            "duration_mae": 27.031407835714568,
+            "interval_coverage": 0.7
+          },
+          {
+            "corridor": "PH>US",
+            "rows": 20,
+            "duration_mae": 28.190394447920358,
+            "interval_coverage": 0.6
+          },
+          {
+            "corridor": "SG>AU",
+            "rows": 19,
+            "duration_mae": 35.05324483549752,
+            "interval_coverage": 0.5789473684210527
+          },
+          {
+            "corridor": "SG>DE",
+            "rows": 23,
+            "duration_mae": 28.87293372549707,
+            "interval_coverage": 0.7391304347826086
+          },
+          {
+            "corridor": "SG>GB",
+            "rows": 15,
+            "duration_mae": 18.812253942577463,
+            "interval_coverage": 0.8666666666666667
+          },
+          {
+            "corridor": "SG>HK",
+            "rows": 13,
+            "duration_mae": 21.463607785890286,
+            "interval_coverage": 0.8461538461538461
+          },
+          {
+            "corridor": "SG>ID",
+            "rows": 18,
+            "duration_mae": 17.684634031143528,
+            "interval_coverage": 0.8333333333333334
+          },
+          {
+            "corridor": "SG>IN",
+            "rows": 16,
+            "duration_mae": 19.25583608398499,
+            "interval_coverage": 0.8125
+          },
+          {
+            "corridor": "SG>JP",
+            "rows": 20,
+            "duration_mae": 24.792984088240097,
+            "interval_coverage": 0.65
+          },
+          {
+            "corridor": "SG>MY",
+            "rows": 17,
+            "duration_mae": 18.843660045200036,
+            "interval_coverage": 0.8823529411764706
+          },
+          {
+            "corridor": "SG>PH",
+            "rows": 14,
+            "duration_mae": 27.369958277107315,
+            "interval_coverage": 0.6428571428571429
+          },
+          {
+            "corridor": "SG>TH",
+            "rows": 18,
+            "duration_mae": 13.060628427142504,
+            "interval_coverage": 0.9444444444444444
+          },
+          {
+            "corridor": "SG>US",
+            "rows": 23,
+            "duration_mae": 22.18567051248982,
+            "interval_coverage": 0.8695652173913043
+          },
+          {
+            "corridor": "TH>AU",
+            "rows": 22,
+            "duration_mae": 20.773730295968587,
+            "interval_coverage": 0.8181818181818182
+          },
+          {
+            "corridor": "TH>DE",
+            "rows": 21,
+            "duration_mae": 29.048175408631675,
+            "interval_coverage": 0.7142857142857143
+          },
+          {
+            "corridor": "TH>GB",
+            "rows": 25,
+            "duration_mae": 19.9349469110328,
+            "interval_coverage": 0.84
+          },
+          {
+            "corridor": "TH>HK",
+            "rows": 20,
+            "duration_mae": 21.55871264071318,
+            "interval_coverage": 0.8
+          },
+          {
+            "corridor": "TH>ID",
+            "rows": 24,
+            "duration_mae": 22.17781698662898,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "TH>IN",
+            "rows": 17,
+            "duration_mae": 22.28054288312902,
+            "interval_coverage": 0.7647058823529411
+          },
+          {
+            "corridor": "TH>JP",
+            "rows": 20,
+            "duration_mae": 12.800320452357123,
+            "interval_coverage": 0.9
+          },
+          {
+            "corridor": "TH>MY",
+            "rows": 15,
+            "duration_mae": 24.382468973945826,
+            "interval_coverage": 0.6666666666666666
+          },
+          {
+            "corridor": "TH>PH",
+            "rows": 19,
+            "duration_mae": 15.971138096918786,
+            "interval_coverage": 0.9473684210526315
+          },
+          {
+            "corridor": "TH>SG",
+            "rows": 24,
+            "duration_mae": 23.648207537280882,
+            "interval_coverage": 0.7916666666666666
+          },
+          {
+            "corridor": "TH>US",
+            "rows": 22,
+            "duration_mae": 19.369428462354254,
+            "interval_coverage": 0.9090909090909091
+          },
+          {
+            "corridor": "US>AU",
+            "rows": 16,
+            "duration_mae": 24.062560781372625,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "US>DE",
+            "rows": 15,
+            "duration_mae": 17.79724001290679,
+            "interval_coverage": 0.9333333333333333
+          },
+          {
+            "corridor": "US>GB",
+            "rows": 17,
+            "duration_mae": 20.34676222145826,
+            "interval_coverage": 0.8823529411764706
+          },
+          {
+            "corridor": "US>HK",
+            "rows": 16,
+            "duration_mae": 15.42361293539916,
+            "interval_coverage": 0.875
+          },
+          {
+            "corridor": "US>ID",
+            "rows": 21,
+            "duration_mae": 20.66373863427977,
+            "interval_coverage": 0.7619047619047619
+          },
+          {
+            "corridor": "US>IN",
+            "rows": 14,
+            "duration_mae": 28.05906979195974,
+            "interval_coverage": 0.5714285714285714
+          },
+          {
+            "corridor": "US>JP",
+            "rows": 18,
+            "duration_mae": 24.008759139401082,
+            "interval_coverage": 0.6111111111111112
+          },
+          {
+            "corridor": "US>MY",
+            "rows": 17,
+            "duration_mae": 17.587347836039104,
+            "interval_coverage": 0.8235294117647058
+          },
+          {
+            "corridor": "US>PH",
+            "rows": 20,
+            "duration_mae": 30.437392916090822,
+            "interval_coverage": 0.65
+          },
+          {
+            "corridor": "US>SG",
+            "rows": 14,
+            "duration_mae": 16.26737526707623,
+            "interval_coverage": 0.9285714285714286
+          },
+          {
+            "corridor": "US>TH",
+            "rows": 17,
+            "duration_mae": 32.31950523285394,
+            "interval_coverage": 0.8235294117647058
+          }
+        ],
+        "amount_band": [
+          {
+            "amount_band": "(0.0, 1000.0]",
+            "rows": 375,
+            "duration_mae": 20.504596948229995,
+            "interval_coverage": 0.832
+          },
+          {
+            "amount_band": "(1000.0, 10000.0]",
+            "rows": 1520,
+            "duration_mae": 22.068936499648913,
+            "interval_coverage": 0.7881578947368421
+          },
+          {
+            "amount_band": "(10000.0, 50000.0]",
+            "rows": 452,
+            "duration_mae": 22.42361093414367,
+            "interval_coverage": 0.7876106194690266
+          },
+          {
+            "amount_band": "(50000.0, inf]",
+            "rows": 54,
+            "duration_mae": 22.32402038983922,
+            "interval_coverage": 0.7407407407407407
+          }
+        ],
+        "hops": [
+          {
+            "hops": 1,
+            "rows": 24,
+            "duration_mae": 17.47764965310007,
+            "interval_coverage": 0.9166666666666666
+          },
+          {
+            "hops": 2,
+            "rows": 608,
+            "duration_mae": 22.033977195459453,
+            "interval_coverage": 0.8305921052631579
+          },
+          {
+            "hops": 3,
+            "rows": 1769,
+            "duration_mae": 21.910036660160035,
+            "interval_coverage": 0.7795364612775579
+          }
+        ]
+      }
+    }
+  ]
+}

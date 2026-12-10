@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/
+.git/
+*.pyc
+.env
+.streamlit/secrets.toml
+demo/*.webm
+.uv-cache/
+.python/
+.venv-launcher-check/
+demo/*.mp4
+
+# Backups written by the 10 December review
+_backup_before_review_*.zip

@@ -1,0 +1,29 @@
+{
+  "missing_endpoint": {
+    "exception": "NodeNotFound",
+    "message": "source node MY-E not in graph"
+  },
+  "invalid_schema_date_status": {
+    "schema_version": "pacs.008.001.08",
+    "schema_status": "ISO 20022 pacs.008.001.08 XSD (SHA-256 pinned)",
+    "schema_valid": false,
+    "facts": {
+      "amount": 10000.0,
+      "currency": "EUR",
+      "source": "MY",
+      "destination": "DE",
+      "transactions": 1
+    },
+    "status": "Review",
+    "model_issue": "none"
+  },
+  "deep_xml": {
+    "exception": "XMLSyntaxError",
+    "message": "Excessive depth in document: 256 use XML_PARSE_HUGE option, line 1, column 772 (<string>, line 1)"
+  },
+  "overnight_window_saturday_01": 7020.0,
+  "cascade_zero_rounds": {
+    "exception": "IndexError",
+    "message": "list index out of range"
+  }
+}

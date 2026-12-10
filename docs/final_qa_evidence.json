@@ -1,0 +1,699 @@
+{
+ "generated": "2026-12-10 Asia/Singapore",
+ "environment": {
+  "linux_cpython": "3.13.18 (main), 3.12 and 3.11 venvs for Docker-step and CI simulation",
+  "packages": "requirements-audit-lock.txt (3.13/3.12); requirements.txt resolution for 3.11"
+ },
+ "tests": {
+  "full_suite": "119 passed, 0 skipped, 92.4 s, -W error::DeprecationWarning (Linux CPython 3.13.18)",
+  "py312_lock_env": "119 passed, 101.6 s",
+  "py311_requirements_env": "119 passed, 100.9 s; compileall, smoke and CLI (1200 rows, 15 trees) passed"
+ },
+ "route_property_check": {
+  "rankings": 5808,
+  "empty_results": 1096,
+  "violations": 0,
+  "note": "all 132 corridors x 8 amounts x 5 outage states; weights (50,30,20) everywhere, plus 4 single/equal weight sets at RM 5,000 without outage"
+ },
+ "xml_security": {
+  "blocked": [
+   "XXE file",
+   "XXE http",
+   "billion laughs",
+   "external DTD",
+   "oversize >100 KB",
+   "5000-deep nesting",
+   "malformed",
+   "empty",
+   "not XML",
+   "invalid UTF-8",
+   "wrong namespace"
+  ],
+  "xinclude": "not processed; blocked by schema",
+  "examples": 11
+ },
+ "data_quality": {
+  "rows": 12000,
+  "nulls": 0,
+  "duplicate_ids": 0,
+  "chronological": true,
+  "currency_consistent": true,
+  "delay_label_consistent": true,
+  "liquidity_violations": 0,
+  "same_seed_identical": true,
+  "sample_matches": true,
+  "realism_limits": {
+   "duration_below_route_base_minutes": "610 rows (5.1%)",
+   "duration_at_3_min_floor": 2,
+   "route_choice": "uniform among eligible paths; 73.7% of rows use 3 hops",
+   "delay_prevalence": 0.6646
+  }
+ },
+ "metric_recompute": "all holdout metrics reproduced from raw predictions with independent formulas; max abs difference 0.000000; trapezoidal PR-AUC 0.96902 vs average precision 0.96903",
+ "shap": {
+  "method": "TreeSHAP on the app duration model",
+  "additivity": "base + sum(effects) = prediction to 1e-4",
+  "changes_with_input": true
+ },
+ "resilience": {
+  "mc_seed_reproducible": true,
+  "components_sum_to_total_max_diff": 1.1e-10,
+  "window_cases_match_hand_calculation": 5,
+  "cascade_unserved_alpha_0_1_3": [
+   0.888,
+   0.174,
+   0.0
+  ],
+  "single_hub_unserved": {
+   "SG-H": 0.169,
+   "HK-H": 0.526,
+   "GB-H": 0.0,
+   "US-H": 0.0
+  }
+ },
+ "kpi_recompute": {
+  "overview": {
+   "volume_rm_m": 101.76,
+   "on_time_pct": 33.5,
+   "median_min": 207,
+   "last_7_days": 468
+  },
+  "network": {
+   "nodes": 16,
+   "edges": 92,
+   "paths_per_corridor": [
+    7.7,
+    4,
+    10
+   ]
+  }
+ },
+ "performance": {
+  "generate_12000_s": 0.78,
+  "train_12000_s": 8.17,
+  "train_25000_s": 10.65,
+  "rank_routes_ms": [
+   79,
+   114
+  ],
+  "predict_one_route_ms": [
+   75,
+   93
+  ],
+  "monte_carlo_10000_runs_ms": [
+   4.0,
+   4.7
+  ],
+  "peak_rss_mb": [
+   278,
+   309
+  ],
+  "streamlit_rss_mb": 340,
+  "browser_cold_load_s": 13.7,
+  "browser_cached_page_switch_s": [
+   0.75,
+   1.01
+  ]
+ },
+ "contrast_wcag": {
+  "text_on_panels_min": 14.1,
+  "muted_on_panels_min": 5.67,
+  "violet_markers_on_panel2": 3.98,
+  "note": "violet is used only for graphics (3:1 threshold), not body text"
+ },
+ "docker": "BLOCKED: daemon started, but Docker Hub base image pull refused by sandbox network allowlist; Dockerfile steps reproduced in a Python 3.12 venv (lock install, startup, /_stcore/health 200, static map 200, bundled font 200)",
+ "ci": "NOT RUN on GitHub; Linux steps simulated locally for Python 3.11 (requirements.txt) and 3.12/3.13 (lock); Windows legs not re-run",
+ "browser_main": {
+  "steps": [
+   {
+    "step": "page: Overview",
+    "ok": true,
+    "secs": 5.7,
+    "info": {
+     "switch_s": 1.37,
+     "exceptions": 0,
+     "tabs": [
+      "Transfer flows",
+      "Processing time",
+      "Riskiest corridors"
+     ]
+    }
+   },
+   {
+    "step": "page: Executive summary",
+    "ok": true,
+    "secs": 2.7,
+    "info": {
+     "switch_s": 0.87,
+     "exceptions": 0,
+     "tabs": []
+    }
+   },
+   {
+    "step": "page: Route optimizer",
+    "ok": true,
+    "secs": 7.5,
+    "info": {
+     "switch_s": 0.85,
+     "exceptions": 0,
+     "tabs": [
+      "Trade-off view",
+      "Uncertainty",
+      "Alternatives & backup",
+      "Settlement check",
+      "All candidates",
+      "Why this ETA?"
+     ]
+    }
+   },
+   {
+    "step": "page: Network intelligence",
+    "ok": true,
+    "secs": 2.5,
+    "info": {
+     "switch_s": 0.78,
+     "exceptions": 0,
+     "tabs": []
+    }
+   },
+   {
+    "step": "page: Scenario lab",
+    "ok": true,
+    "secs": 2.5,
+    "info": {
+     "switch_s": 0.77,
+     "exceptions": 0,
+     "tabs": []
+    }
+   },
+   {
+    "step": "page: Resilience lab",
+    "ok": true,
+    "secs": 5.7,
+    "info": {
+     "switch_s": 0.81,
+     "exceptions": 0,
+     "tabs": [
+      "Monte Carlo delays",
+      "Cascading disruption",
+      "Bottlenecks",
+      "Settlement constraints"
+     ]
+    }
+   },
+   {
+    "step": "page: Message intelligence",
+    "ok": true,
+    "secs": 5.0,
+    "info": {
+     "switch_s": 0.82,
+     "exceptions": 0,
+     "tabs": [
+      "Validate & classify",
+      "Anomaly monitor",
+      "Investigation brief"
+     ]
+    }
+   },
+   {
+    "step": "page: Research & benchmarks",
+    "ok": true,
+    "secs": 5.7,
+    "info": {
+     "switch_s": 0.84,
+     "exceptions": 0,
+     "tabs": [
+      "Corridor costs (World Bank)",
+      "G20 targets",
+      "ASEAN & Project Nexus",
+      "Nexus what-if"
+     ]
+    }
+   },
+   {
+    "step": "page: Model evaluation",
+    "ok": true,
+    "secs": 6.3,
+    "info": {
+     "switch_s": 0.82,
+     "exceptions": 0,
+     "tabs": [
+      "Holdout vs baseline",
+      "Probability calibration",
+      "Uncertainty intervals",
+      "Model comparison",
+      "Rolling & multi-seed"
+     ]
+    }
+   },
+   {
+    "step": "repeated navigation (cached)",
+    "ok": true,
+    "secs": 7.8,
+    "info": {
+     "Overview": 0.87,
+     "Executive summary": 0.85,
+     "Route optimizer": 1.0,
+     "Network intelligence": 0.8,
+     "Scenario lab": 0.77,
+     "Resilience lab": 0.99,
+     "Message intelligence": 1.01,
+     "Research & benchmarks": 0.75,
+     "Model evaluation": 0.75
+    }
+   },
+   {
+    "step": "overview: tabs, search, CSV downloads",
+    "ok": true,
+    "secs": 4.1,
+    "info": {
+     "tabs": [
+      "Transfer flows",
+      "Processing time",
+      "Riskiest corridors"
+     ],
+     "risky_tab_rows": 1,
+     "search_caption": [
+      "Showing 1 of 1 matching synthetic records (newest first, max 500 displayed)."
+     ],
+     "filtered_csv": {
+      "file": "filtered_transactions.csv",
+      "rows": 1,
+      "ids": [
+       "SIM-0000010"
+      ]
+     },
+     "full_csv": {
+      "file": "synthetic_transactions.csv",
+      "rows": 12000,
+      "cols": 21,
+      "origin": [
+       "synthetic"
+      ]
+     }
+    }
+   },
+   {
+    "step": "route optimizer: priorities, tabs, extremes, empty states",
+    "ok": true,
+    "secs": 16.8,
+    "info": {
+     "recommendation_changes_with_priorities": true,
+     "tabs": [
+      "Trade-off view",
+      "Uncertainty",
+      "Alternatives & backup",
+      "Settlement check",
+      "All candidates",
+      "Why this ETA?"
+     ],
+     "why_eta_method": false,
+     "no_route_message": true,
+     "after_cap_amount": "200000.00",
+     "routes_after_cap": false,
+     "below_min_clamped_to": "99",
+     "all_zero_weights_error": true,
+     "exceptions": 0
+    }
+   },
+   {
+    "step": "scenario lab: fee/load extremes and outage",
+    "ok": true,
+    "secs": 7.8,
+    "info": {
+     "extrapolation_warning": false,
+     "stress_metrics": [],
+     "exceptions": 0
+    }
+   },
+   {
+    "step": "resilience lab: toggle and tabs",
+    "ok": true,
+    "secs": 4.9,
+    "info": {
+     "hold_toggle_on": true,
+     "tabs": [
+      "Monte Carlo delays",
+      "Cascading disruption",
+      "Bottlenecks",
+      "Settlement constraints"
+     ],
+     "exceptions": 0
+    }
+   },
+   {
+    "step": "message intelligence: 11 examples, upload, detectors, downloads",
+    "ok": true,
+    "secs": 28.6,
+    "info": {
+     "examples": {
+      "Valid fictional message": "Pass",
+      "Missing end-to-end reference": "Blocked",
+      "Negative amount": "Blocked",
+      "Too many decimals": "Blocked",
+      "Unsupported currency": "Blocked",
+      "Malformed agent identifier": "Blocked",
+      "NbOfTxs mismatch": "Blocked",
+      "Missing debtor name": "Review",
+      "Weekend settlement date": "Review",
+      "Wrong message version": "Blocked",
+      "Entity-expansion attack (blocked)": "Blocked"
+     },
+     "uploaded_xxe_status": "Blocked",
+     "message_brief": {
+      "file": "message_brief.md",
+      "bytes": 1571,
+      "disclaimer": true
+     },
+     "detectors_ok": true,
+     "transaction_brief": {
+      "file": "brief_SIM-0010144.md",
+      "bytes": 1872,
+      "disclaimer": true
+     },
+     "exceptions": 0
+    }
+   },
+   {
+    "step": "research: tabs and attribution",
+    "ok": true,
+    "secs": 4.8,
+    "info": {
+     "tabs": [
+      "Corridor costs (World Bank)",
+      "G20 targets",
+      "ASEAN & Project Nexus",
+      "Nexus what-if"
+     ],
+     "attribution_visible": true,
+     "exceptions": 0
+    }
+   },
+   {
+    "step": "model evaluation: comparison + rolling buttons, JSON download",
+    "ok": true,
+    "secs": 8.1,
+    "info": {
+     "model_comparison_s": 0.8,
+     "rolling_s": 0.8,
+     "eval_json": {
+      "file": "evaluation.json",
+      "mae": 21.287
+     },
+     "exceptions": 0
+    }
+   },
+   {
+    "step": "page refresh",
+    "ok": true,
+    "secs": 2.4,
+    "info": {
+     "after_reload_page": "Overview",
+     "exceptions": 0
+    }
+   }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "http_errors": [],
+  "timings_s": {
+   "initial_load_cold": 1.8,
+   "switch_to_Overview": 1.37,
+   "switch_to_Executive summary": 0.87,
+   "switch_to_Route optimizer": 0.85,
+   "switch_to_Network intelligence": 0.78,
+   "switch_to_Scenario lab": 0.77,
+   "switch_to_Resilience lab": 0.81,
+   "switch_to_Message intelligence": 0.82,
+   "switch_to_Research & benchmarks": 0.84,
+   "switch_to_Model evaluation": 0.82
+  }
+ },
+ "browser_journey": {
+  "steps": [
+   {
+    "step": "journey",
+    "ok": true,
+    "secs": 15.1,
+    "info": {
+     "case_id": "SIM-0011999",
+     "banner": "Current payment case: IN \u2192 GB \u00b7 RM 150,000.00 equivalent \u00b7 2025-06-29 23:49 UTC \u00b7 missing reference \u00b7 SIM-0011999",
+     "landed_on_network": true,
+     "pages": {
+      "Route optimizer": {
+       "banner_same": true,
+       "exceptions": 0,
+       "amount_field": "150000.00",
+       "has_recommendation_or_empty_state": true
+      },
+      "Scenario lab": {
+       "banner_same": true,
+       "exceptions": 0
+      },
+      "Resilience lab": {
+       "banner_same": true,
+       "exceptions": 0,
+       "outage_carried": "SG-H"
+      },
+      "Message intelligence": {
+       "banner_same": true,
+       "exceptions": 0,
+       "delay_amount": "150000.00"
+      },
+      "Executive summary": {
+       "banner_same": true,
+       "exceptions": 0,
+       "case_md": {
+        "file": "payment_case.md",
+        "has_case_id": true,
+        "stress_SG-H": true
+       },
+       "exec_brief": {
+        "file": "flowbridge_executive_brief.md",
+        "bytes": 3842,
+        "worst_hub_line": [
+         "| Worst single-hub failure (\u03b1 = 1.0) | HK-H: failed HK-H, SG-H, GB-H; unserved demand 53% |"
+        ]
+       }
+      }
+     },
+     "risky_head": ""
+    }
+   },
+   {
+    "step": "research attribution",
+    "ok": true,
+    "secs": 2.3,
+    "info": {
+     "note": "checked before fix: attribution inside collapsed expander",
+     "attribution_visible": true,
+     "cc_by": true
+    }
+   },
+   {
+    "step": "responsive and keyboard",
+    "ok": true,
+    "secs": 6.4,
+    "info": {
+     "tablet": {
+      "horizontal_overflow_px": 0,
+      "main_overflow_px": 0
+     },
+     "mobile": {
+      "horizontal_overflow_px": 0,
+      "main_overflow_px": 0
+     },
+     "tab_sequence": [
+      "keyboard_arrow_right\n\nContinue",
+      "Link to heading",
+      "Corridor costs (World Bank)",
+      "http://remittanceprices.worldb",
+      "keyboard_arrow_right\n\nData tab",
+      "Skip to main content\nFlowBridg",
+      "Skip to main content",
+      "INPUT"
+     ]
+    }
+   }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "http_errors": [],
+  "timings_s": {}
+ },
+ "browser_route": {
+  "steps": [
+   {
+    "step": "route extras",
+    "ok": true,
+    "secs": 12.5,
+    "info": {
+     "why_eta_treeshap": true,
+     "routes_after_cap": true,
+     "typed_99_field": "99",
+     "typed_99_banner": "Current payment case: MY \u2192 DE \u00b7 RM 200,000.00 equivalent \u00b7 2025-03-04 10:00 UTC \u00b7 clean message",
+     "typed_99_notice": [],
+     "plotly_play_buttons": 1,
+     "plots": 3,
+     "hover_label_shown": false,
+     "zoom_drag_ok": true,
+     "exceptions": 0
+    }
+   }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "http_errors": [],
+  "timings_s": {}
+ },
+ "rpw_live_check": {
+  "Australia>India": {
+   "usd200": "6.15",
+   "usd500": "3.53",
+   "collected": "Aug 15, 2025 - Sep 10, 2025"
+  },
+  "Australia>Indonesia": {
+   "usd200": "3.28",
+   "usd500": "2.46",
+   "collected": "Aug 14, 2025 - Aug 27, 2025"
+  },
+  "Australia>Malaysia": {
+   "usd200": "3.65",
+   "usd500": "2.73",
+   "collected": "Aug 18, 2025 - Aug 25, 2025"
+  },
+  "Australia>Philippines": {
+   "usd200": "2.61",
+   "usd500": "1.47",
+   "collected": "Aug 18, 2025 - Sep 03, 2025"
+  },
+  "Australia>Thailand": {
+   "usd200": "4.20",
+   "usd500": "3.24",
+   "collected": "Aug 19, 2025 - Aug 25, 2025"
+  },
+  "Germany>India": {
+   "usd200": "6.53",
+   "usd500": "3.40",
+   "collected": "Aug 18, 2025 - Aug 26, 2025"
+  },
+  "Germany>Thailand": {
+   "usd200": "6.65",
+   "usd500": "3.94",
+   "collected": "Aug 08, 2025 - Aug 22, 2025"
+  },
+  "Japan>India": {
+   "usd200": "8.72",
+   "usd500": "4.48",
+   "collected": "Aug 18, 2025 - Aug 27, 2025"
+  },
+  "Japan>Indonesia": {
+   "usd200": "5.63",
+   "usd500": "3.07",
+   "collected": "Aug 18, 2025 - Aug 27, 2025"
+  },
+  "Japan>Philippines": {
+   "usd200": "12.88",
+   "usd500": "6.53",
+   "collected": "Aug 18, 2025 - Aug 27, 2025"
+  },
+  "Japan>Thailand": {
+   "usd200": "8.33",
+   "usd500": "4.43",
+   "collected": "Aug 18, 2025 - Aug 27, 2025"
+  },
+  "Malaysia>India": {
+   "usd200": "3.33",
+   "usd500": "2.44",
+   "collected": "Jul 08, 2025 - Sep 04, 2025"
+  },
+  "Malaysia>Indonesia": {
+   "usd200": "4.80",
+   "usd500": "3.46",
+   "collected": "Jul 08, 2025 - Sep 04, 2025"
+  },
+  "Malaysia>Philippines": {
+   "usd200": "3.92",
+   "usd500": "2.53",
+   "collected": "Aug 18, 2025 - Sep 04, 2025"
+  },
+  "Malaysia>Thailand": {
+   "usd200": "4.67",
+   "usd500": "3.32",
+   "collected": "Aug 19, 2025 - Sep 04, 2025"
+  },
+  "Singapore>India": {
+   "usd200": "2.92",
+   "usd500": "2.18",
+   "collected": "Aug 19, 2025 - Aug 25, 2025"
+  },
+  "Singapore>Indonesia": {
+   "usd200": "3.23",
+   "usd500": "2.10",
+   "collected": "Aug 19, 2025 - Aug 25, 2025"
+  },
+  "Singapore>Malaysia": {
+   "usd200": "4.59",
+   "usd500": "3.17",
+   "collected": "Aug 19, 2025 - Aug 25, 2025"
+  },
+  "Singapore>Philippines": {
+   "usd200": "3.16",
+   "usd500": "2.09",
+   "collected": "Aug 19, 2025 - Aug 25, 2025"
+  },
+  "Singapore>Thailand": {
+   "usd200": "4.49",
+   "usd500": "3.53",
+   "collected": "Aug 19, 2025 - Aug 25, 2025"
+  },
+  "Thailand>India": {
+   "usd200": "12.59",
+   "usd500": "7.15",
+   "collected": "Aug 19, 2025 - Aug 28, 2025"
+  },
+  "Thailand>Indonesia": {
+   "usd200": "12.81",
+   "usd500": "7.55",
+   "collected": "Aug 19, 2025 - Aug 28, 2025"
+  },
+  "United Kingdom>India": {
+   "usd200": "1.91",
+   "usd500": "1.12",
+   "collected": "Aug 08, 2025 - Sep 03, 2025"
+  },
+  "United Kingdom>Philippines": {
+   "usd200": "3.33",
+   "usd500": "2.00",
+   "collected": "Aug 08, 2025 - Sep 01, 2025"
+  },
+  "United Kingdom>Thailand": {
+   "usd200": "5.04",
+   "usd500": "3.57",
+   "collected": "Aug 08, 2025 - Aug 22, 2025"
+  },
+  "United States>India": {
+   "usd200": "3.68",
+   "usd500": "2.45",
+   "collected": "Aug 04, 2025 - Aug 28, 2025"
+  },
+  "United States>Indonesia": {
+   "usd200": "5.71",
+   "usd500": "3.80",
+   "collected": "Aug 13, 2025 - Aug 20, 2025"
+  },
+  "United States>Philippines": {
+   "usd200": "4.52",
+   "usd500": "2.87",
+   "collected": "Aug 04, 2025 - Aug 21, 2025"
+  },
+  "United States>Thailand": {
+   "usd200": "7.48",
+   "usd500": "4.45",
+   "collected": "Aug 12, 2025 - Aug 20, 2025"
+  }
+ }
+}

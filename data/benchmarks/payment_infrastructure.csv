@@ -1,0 +1,13 @@
+market,domestic_fast_payment_system,launch_year,nexus_status_dec_2026,notes,source
+MY,DuitNow on PayNet's Real-time Retail Payments Platform (RPP),2018,Member (Nexus Global Payments),PayNet is part of the appointed Nexus Technical Operator JV,"https://www.euromonitor.com/article/navigating-the-global-fast-payment-frontier; NTO: https://www.barchart.com/story/news/103240/nexus-global-payments-appoints-technical-operator"
+SG,FAST (2014) with PayNow proxy layer (2017),2014,Member (Nexus Global Payments),First ASEAN cross-border fund-transfer link with Thailand in April 2021; NETS is part of the NTO JV,"https://en.wikipedia.org/wiki/Instant_payment; IMF SIP 2026/013"
+TH,PromptPay,2016,Member (Nexus Global Payments),First QR linkage with Japan in 2018,"https://www.euromonitor.com/article/navigating-the-global-fast-payment-frontier; IMF SIP 2026/013"
+ID,BI-FAST,2021,Member since Feb 2026 (previously special observer),BI-FAST to be connected to Nexus,"https://fintechnews.sg/77246/payments/a-snapshot-of-major-real-time-payments-networks-in-asia/; https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_282426.aspx"
+PH,InstaPay (real-time) and PESONet (batch),2018,Member (Nexus Global Payments),,"https://www.theasianbanker.com/updates-and-articles/project-nexus-to-transform-global-payments-going-live-in-2026 (launch year: verify)"
+IN,Unified Payments Interface (UPI),2016,Member (Nexus Global Payments),Joined Project Nexus in phase 4 (2024),"https://www.bis.org/press/p240701.htm (launch year: verify)"
+HK,Faster Payment System (FPS),2018,Not a member,,"FIS Global Payments Report (launch year: verify)"
+GB,Faster Payments,2008,Not a member,,"https://en.wikipedia.org/wiki/Instant_payment"
+DE,SEPA Instant Credit Transfer / Eurosystem TIPS,2018,Not a member,TIPS was linked in the 2022-23 Nexus prototype with Malaysia and Singapore,"https://www.mas.gov.sg/news/media-releases/2023/project-nexus-prototype-links-payment-systems (launch year: verify)"
+US,FedNow (2023) and RTP (2017),2023,Not a member,,"https://wikiwand.com/en/Instant_payment"
+AU,New Payments Platform (NPP),2018,Not a member,,"https://www.euromonitor.com/article/navigating-the-global-fast-payment-frontier (launch year: verify)"
+JP,Zengin Data Telecommunication System,1973,Not a member,Oldest real-time system covered in GPR 2023,"https://fintechnews.sg/77246/payments/a-snapshot-of-major-real-time-payments-networks-in-asia/"

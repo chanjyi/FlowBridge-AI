@@ -1,0 +1,30 @@
+sending_country,receiving_country,source,destination,quarter,data_collected,amount_usd200_local,avg_total_cost_pct_usd200,amount_usd500_local,avg_total_cost_pct_usd500,source_url
+Singapore,Malaysia,SG,MY,2025Q3,"Aug 19, 2025 - Aug 25, 2025",260.00 SGD,4.59,645.00 SGD,3.17,https://remittanceprices.worldbank.org/corridor/Singapore/Malaysia
+Singapore,Thailand,SG,TH,2025Q3,"Aug 19, 2025 - Aug 25, 2025",260.00 SGD,4.49,645.00 SGD,3.53,https://remittanceprices.worldbank.org/corridor/Singapore/Thailand
+Singapore,Indonesia,SG,ID,2025Q3,"Aug 19, 2025 - Aug 25, 2025",260.00 SGD,3.23,645.00 SGD,2.10,https://remittanceprices.worldbank.org/corridor/Singapore/Indonesia
+Singapore,Philippines,SG,PH,2025Q3,"Aug 19, 2025 - Aug 25, 2025",260.00 SGD,3.16,645.00 SGD,2.09,https://remittanceprices.worldbank.org/corridor/Singapore/Philippines
+Singapore,India,SG,IN,2025Q3,"Aug 19, 2025 - Aug 25, 2025",260.00 SGD,2.92,645.00 SGD,2.18,https://remittanceprices.worldbank.org/corridor/Singapore/India
+Malaysia,Thailand,MY,TH,2025Q3,"Aug 19, 2025 - Sep 04, 2025",610.00 MYR,4.67,1530.00 MYR,3.32,https://remittanceprices.worldbank.org/corridor/Malaysia/Thailand
+Malaysia,Indonesia,MY,ID,2025Q3,"Jul 08, 2025 - Sep 04, 2025",610.00 MYR,4.80,1530.00 MYR,3.46,https://remittanceprices.worldbank.org/corridor/Malaysia/Indonesia
+Malaysia,Philippines,MY,PH,2025Q3,"Aug 18, 2025 - Sep 04, 2025",610.00 MYR,3.92,1530.00 MYR,2.53,https://remittanceprices.worldbank.org/corridor/Malaysia/Philippines
+Malaysia,India,MY,IN,2025Q3,"Jul 08, 2025 - Sep 04, 2025",610.00 MYR,3.33,1530.00 MYR,2.44,https://remittanceprices.worldbank.org/corridor/Malaysia/India
+Thailand,Indonesia,TH,ID,2025Q3,"Aug 19, 2025 - Aug 28, 2025",7100.00 THB,12.81,17800.00 THB,7.55,https://remittanceprices.worldbank.org/corridor/Thailand/Indonesia
+Thailand,India,TH,IN,2025Q3,"Aug 19, 2025 - Aug 28, 2025",7100.00 THB,12.59,17800.00 THB,7.15,https://remittanceprices.worldbank.org/corridor/Thailand/India
+Australia,Malaysia,AU,MY,2025Q3,"Aug 18, 2025 - Aug 25, 2025",200.00 AUD,3.65,500.00 AUD,2.73,https://remittanceprices.worldbank.org/corridor/Australia/Malaysia
+Australia,Thailand,AU,TH,2025Q3,"Aug 19, 2025 - Aug 25, 2025",200.00 AUD,4.20,500.00 AUD,3.24,https://remittanceprices.worldbank.org/corridor/Australia/Thailand
+Australia,Indonesia,AU,ID,2025Q3,"Aug 14, 2025 - Aug 27, 2025",200.00 AUD,3.28,500.00 AUD,2.46,https://remittanceprices.worldbank.org/corridor/Australia/Indonesia
+Australia,Philippines,AU,PH,2025Q3,"Aug 18, 2025 - Sep 03, 2025",200.00 AUD,2.61,500.00 AUD,1.47,https://remittanceprices.worldbank.org/corridor/Australia/Philippines
+Australia,India,AU,IN,2025Q3,"Aug 15, 2025 - Sep 10, 2025",200.00 AUD,6.15,500.00 AUD,3.53,https://remittanceprices.worldbank.org/corridor/Australia/India
+Germany,Thailand,DE,TH,2025Q3,"Aug 08, 2025 - Aug 22, 2025",140.00 EUR,6.65,345.00 EUR,3.94,https://remittanceprices.worldbank.org/corridor/Germany/Thailand
+Germany,India,DE,IN,2025Q3,"Aug 18, 2025 - Aug 26, 2025",140.00 EUR,6.53,345.00 EUR,3.40,https://remittanceprices.worldbank.org/corridor/Germany/India
+Japan,Thailand,JP,TH,2025Q3,"Aug 18, 2025 - Aug 27, 2025",17000.00 JPY,8.33,42000.00 JPY,4.43,https://remittanceprices.worldbank.org/corridor/Japan/Thailand
+Japan,Indonesia,JP,ID,2025Q3,"Aug 18, 2025 - Aug 27, 2025",17000.00 JPY,5.63,42000.00 JPY,3.07,https://remittanceprices.worldbank.org/corridor/Japan/Indonesia
+Japan,Philippines,JP,PH,2025Q3,"Aug 18, 2025 - Aug 27, 2025",17000.00 JPY,12.88,42000.00 JPY,6.53,https://remittanceprices.worldbank.org/corridor/Japan/Philippines
+Japan,India,JP,IN,2025Q3,"Aug 18, 2025 - Aug 27, 2025",17000.00 JPY,8.72,42000.00 JPY,4.48,https://remittanceprices.worldbank.org/corridor/Japan/India
+United Kingdom,Thailand,GB,TH,2025Q3,"Aug 08, 2025 - Aug 22, 2025",120.00 GBP,5.04,300.00 GBP,3.57,https://remittanceprices.worldbank.org/corridor/United%20Kingdom/Thailand
+United Kingdom,Philippines,GB,PH,2025Q3,"Aug 08, 2025 - Sep 01, 2025",120.00 GBP,3.33,300.00 GBP,2.00,https://remittanceprices.worldbank.org/corridor/United%20Kingdom/Philippines
+United Kingdom,India,GB,IN,2025Q3,"Aug 08, 2025 - Sep 03, 2025",120.00 GBP,1.91,300.00 GBP,1.12,https://remittanceprices.worldbank.org/corridor/United%20Kingdom/India
+United States,Thailand,US,TH,2025Q3,"Aug 12, 2025 - Aug 20, 2025",200.00 USD,7.48,500.00 USD,4.45,https://remittanceprices.worldbank.org/corridor/United%20States/Thailand
+United States,Indonesia,US,ID,2025Q3,"Aug 13, 2025 - Aug 20, 2025",200.00 USD,5.71,500.00 USD,3.80,https://remittanceprices.worldbank.org/corridor/United%20States/Indonesia
+United States,Philippines,US,PH,2025Q3,"Aug 04, 2025 - Aug 21, 2025",200.00 USD,4.52,500.00 USD,2.87,https://remittanceprices.worldbank.org/corridor/United%20States/Philippines
+United States,India,US,IN,2025Q3,"Aug 04, 2025 - Aug 28, 2025",200.00 USD,3.68,500.00 USD,2.45,https://remittanceprices.worldbank.org/corridor/United%20States/India
